@@ -1,15 +1,15 @@
 [
   {
     "label": "Ibovespa",
-    "price": "178.348",
-    "chg": "+1,01%",
-    "text": "178.348pts"
+    "price": "178.346",
+    "chg": "0,00%",
+    "text": "178.346pts"
   },
   {
     "label": "DÓLAR",
-    "price": "5,57",
-    "chg": "+0,97%",
-    "text": "R$5,57"
+    "price": "5,56",
+    "chg": "-0,17%",
+    "text": "R$5,56"
   },
   {
     "label": "PETR4",
