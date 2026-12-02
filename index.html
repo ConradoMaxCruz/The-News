@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261202055640"/>
+<link rel="stylesheet" href="styles.css?v=20261202081003"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261202055640"/>
+<meta name="edition-version" content="20261202081003"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-02T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-02T08:09-03:00">08:09</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Quarta-feira, 2 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-02T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-02T08:09-03:00">08:09</time></span>
     <span>Nº 073</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-02/ultimas-5.html"><time>07:59</time><span>CEO da Nvidia admitiu sob juramento que chips da empresa foram desviados para a China, diz deputado dos EUA</span></a></li><li><a href="materias/2026-12-02/ultimas-4.html"><time>07:40</time><span>Em operação incomum, Exército de Israel diz ter demolido seis postos de colonos na Cisjordânia e prendido 13</span></a></li><li><a href="materias/2026-12-02/ultimas-3.html"><time>07:06</time><span>Operação do MP-SP mira dinheiro lavado do PCC em contratos de prefeituras da Grande São Paulo, como Barueri e Osasco</span></a></li><li><a href="materias/2026-12-02/ultimas-2.html"><time>06:22</time><span>Rubio vê sinais &quot;alarmantes&quot; de que a guerra na Ucrânia pode se espalhar para outros países</span></a></li><li><a href="materias/2026-12-02/ultimas-1.html"><time>04:00</time><span>Brasil faz hoje seu primeiro leilão de baterias para armazenar energia, ainda sem definir quem paga a conta</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-02/ultimas-5.html"><time>07:59</time><span>CEO da Nvidia admitiu sob juramento que chips da empresa foram desviados para a China, diz deputado dos EUA</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-02/ultimas-4.html"><time>07:40</time><span>Em operação incomum, Exército de Israel diz ter demolido seis postos de colonos na Cisjordânia e prendido 13</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-02/ultimas-3.html"><time>07:06</time><span>Operação do MP-SP mira dinheiro lavado do PCC em contratos de prefeituras da Grande São Paulo, como Barueri e Osasco</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-02/ultimas-2.html"><time>06:22</time><span>Rubio vê sinais &quot;alarmantes&quot; de que a guerra na Ucrânia pode se espalhar para outros países</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-02/ultimas-1.html"><time>04:00</time><span>Brasil faz hoje seu primeiro leilão de baterias para armazenar energia, ainda sem definir quem paga a conta</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:09</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:09</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-02/capa-1.html"><img class="dq-thumb" src="img/2026-12-02/capa.jpg?v=ce3230f5" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Warren Buffett, o &quot;Oráculo de Omaha&quot;, morre aos 96 anos</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-02/ultimas-5.html"><img class="dq-thumb" src="img/2026-12-02/ultimas-5.jpg?v=f365e978" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">CEO da Nvidia admitiu sob juramento que chips da empresa foram desviados para a China, diz deputado dos EUA</span><span class="pr-meta">g1/AFP · 07:59</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-02/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-02/ultimas-3.jpg?v=5f9404f9" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Operação do MP-SP mira dinheiro lavado do PCC em contratos de prefeituras da Grande São Paulo, como Barueri e Osasco</span><span class="pr-meta">CNN Brasil · 07:06</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-02/brasil-1.html"><img class="dq-thumb" src="img/2026-12-02/card-brasil-1.jpg?v=3cfc6ffe" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">PF investiga denúncias de que diretor da Anvisa favorecia empresas na liberação de insumos de canetas emagrecedoras</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-02/mundo-1.html"><img class="dq-thumb" src="img/2026-12-02/card-mundo-1.jpg?v=84ebd796" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Lituânia vai enviar mais tropas para a fronteira com Kaliningrado, exclave russo no Báltico</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-02/ia-1.html"><img class="dq-thumb" src="img/2026-12-02/card-ia-1.jpg?v=5cb7fb19" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Pais processam o Google para tirar a IA Gemini das ferramentas educacionais nos EUA</span><span class="pr-meta">g1 (AP)</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-02/brasil-2.html"><img class="dq-thumb" src="img/2026-12-02/card-brasil-2.jpg?v=3bf5d3c3" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Justiça nega quase 79 mil medidas protetivas em dez meses e já supera o recorde de 2025</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-02/tecnologia-2.html"><img class="dq-thumb" src="img/2026-12-02/card-tecnologia-2.jpg?v=f0013663" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">WhatsApp e Telegram pedem atualização urgente do iPhone contra falha crítica do iOS</span><span class="pr-meta">Canaltech</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-02/ultimas-4.html"><img class="dq-thumb" src="img/2026-12-02/ultimas-4.jpg?v=882fbbbe" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Em operação incomum, Exército de Israel diz ter demolido seis postos de colonos na Cisjordânia e prendido 13</span><span class="pr-meta">CNN Brasil/Reuters · 07:40</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-02/ultimas-1.html"><img class="dq-thumb" src="img/2026-12-02/ultimas-1.jpg?v=0759b4e8" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Brasil faz hoje seu primeiro leilão de baterias para armazenar energia, ainda sem definir quem paga a conta</span><span class="pr-meta">CNN Brasil · 04:00</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:09</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-02/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-02T07:59-03:00">07:59</time> · <span class="ult-src">g1/AFP</span> · <span class="ult-tag">Tecnologia</span></div><h3 class="ult-h">CEO da Nvidia admitiu sob juramento que chips da empresa foram desviados para a China, diz deputado dos EUA</h3><p class="ult-dek">Jensen Huang depôs por quase 12 horas no Congresso americano; o democrata Gregory Meeks diz que ele mudou a versão de declarações anteriores.</p></div><img class="ult-thumb" src="img/2026-12-02/ultimas-5.jpg?v=f365e978" alt="Jensen Huang, CEO da Nvidia, chega ao Capitólio acompanhado de seguranças" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-02/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-02T07:40-03:00">07:40</time> · <span class="ult-src">CNN Brasil/Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Em operação incomum, Exército de Israel diz ter demolido seis postos de colonos na Cisjordânia e prendido 13</h3><p class="ult-dek">Ação perto de Ramallah vem um dia depois de ataques de colonos a igrejas; moradores palestinos falam em mudança inédita.</p></div><img class="ult-thumb" src="img/2026-12-02/ultimas-4.jpg?v=882fbbbe" alt="Morador observa construção destruída na Cisjordânia" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-02/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-02T07:06-03:00">07:06</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Operação do MP-SP mira dinheiro lavado do PCC em contratos de prefeituras da Grande São Paulo, como Barueri e Osasco</h3><p class="ult-dek">Gaeco cumpre 69 mandados de busca; Justiça mandou prender três investigados, afastar seis servidores e suspender 13 empresas de licitações.</p></div><img class="ult-thumb" src="img/2026-12-02/ultimas-3.jpg?v=5f9404f9" alt="Sigla PCC pichada em parede" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-02/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-02T06:22-03:00">06:22</time> · <span class="ult-src">CNN Brasil/Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Rubio vê sinais &quot;alarmantes&quot; de que a guerra na Ucrânia pode se espalhar para outros países</h3><p class="ult-dek">Secretário de Estado dos EUA falou antes de reunião de chanceleres da Otan em Bruxelas; Rutte diz que Rússia conhece as linhas vermelhas da aliança.</p></div><img class="ult-thumb" src="img/2026-12-02/ultimas-2.jpg?v=69c00443" alt="Marco Rubio, secretário de Estado dos EUA, discursa em púlpito da Casa Branca" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-02/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-02T04:00-03:00">04:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Brasil faz hoje seu primeiro leilão de baterias para armazenar energia, ainda sem definir quem paga a conta</h3><p class="ult-dek">Disputa da Aneel começa às 10h na CCEE; Petrobras, Engie e CPFL estão entre os interessados, mas EDP e Taesa ficaram de fora.</p></div><img class="ult-thumb" src="img/2026-12-02/ultimas-1.jpg?v=0759b4e8" alt="Contêineres de baterias para armazenamento de energia ao lado de uma subestação" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
