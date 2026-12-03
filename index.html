@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261203055646"/>
+<link rel="stylesheet" href="styles.css?v=20261203081220"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261203055646"/>
+<meta name="edition-version" content="20261203081220"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-03T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-03T08:12-03:00">08:12</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Quinta-feira, 3 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-03T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-03T08:12-03:00">08:12</time></span>
     <span>Nº 074</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-03/ultimas-4.html"><time>08:00</time><span>Governo Trump propõe definição federal de ultraprocessados e merenda escolar sem adoçantes artificiais</span></a></li><li><a href="materias/2026-12-03/ultimas-3.html"><time>08:00</time><span>Facções criminosas já estão em mais da metade das cidades da Amazônia Legal, aponta estudo</span></a></li><li><a href="materias/2026-12-03/ultimas-2.html"><time>07:33</time><span>Operação contra pirataria digital em 11 países bloqueia 2,7 mil sites e atinge 4,2 mil canais do Telegram</span></a></li><li><a href="materias/2026-12-03/ultimas-1.html"><time>06:21</time><span>Ex-general que liderou tentativa de golpe de 2024 na Bolívia é condenado a 15 anos de prisão</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-03/ultimas-4.html"><time>08:00</time><span>Governo Trump propõe definição federal de ultraprocessados e merenda escolar sem adoçantes artificiais</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-03/ultimas-3.html"><time>08:00</time><span>Facções criminosas já estão em mais da metade das cidades da Amazônia Legal, aponta estudo</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-03/ultimas-2.html"><time>07:33</time><span>Operação contra pirataria digital em 11 países bloqueia 2,7 mil sites e atinge 4,2 mil canais do Telegram</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-03/ultimas-1.html"><time>06:21</time><span>Ex-general que liderou tentativa de golpe de 2024 na Bolívia é condenado a 15 anos de prisão</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:12</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,31 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:12</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-03/capa-1.html"><img class="dq-thumb" src="img/2026-12-03/capa.jpg?v=2657a0ac" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Clima</span><span class="pr-h">El Niño mais forte já registrado deve durar até pelo menos março de 2027, diz agência da ONU</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-03/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-03/ultimas-3.jpg?v=22b26ae1" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Facções criminosas já estão em mais da metade das cidades da Amazônia Legal, aponta estudo</span><span class="pr-meta">g1 · 08:00</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-03/brasil-1.html"><img class="dq-thumb" src="img/2026-12-03/card-brasil-1.jpg?v=2967ab0e" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Congresso promulga hoje a PEC da Segurança, que abre caminho para o novo ministério de Alckmin</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-03/mundo-1.html"><img class="dq-thumb" src="img/2026-12-03/card-mundo-1.jpg?v=b226b9a3" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Lula chega a Montevidéu para a Cúpula do Mercosul em meio à crise com Milei e deve cobrar negociação em bloco</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-03/tecnologia-1.html"><img class="dq-thumb" src="img/2026-12-03/card-tecnologia-1.jpg?v=4993eb4b" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">Amazon, Apple, Google, Microsoft, OpenAI e Anthropic pedem migração urgente para criptografia pós-quântica</span><span class="pr-meta">CNN Brasil (Reuters)</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-03/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-03/ultimas-2.jpg?v=f06f1ee6" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Operação contra pirataria digital em 11 países bloqueia 2,7 mil sites e atinge 4,2 mil canais do Telegram</span><span class="pr-meta">g1 · 07:33</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-03/ia-1.html"><img class="dq-thumb" src="img/2026-12-03/card-ia-1.jpg?v=ecd61203" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Advogado da Nvidia contradiz Jensen Huang em depoimento ao Congresso dos EUA sobre chips desviados para a China</span><span class="pr-meta">CNN Brasil</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-03/brasil-2.html"><img class="dq-thumb" src="img/2026-12-03/card-brasil-2.jpg?v=4751c3cf" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Mesmo com o PIB em queda, economistas ficam mais otimistas com 2027 após a escolha de Trabuco</span><span class="pr-meta">g1 (BBC News Brasil)</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:12</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-03/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-03T08:00-03:00">08:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Saúde</span></div><h3 class="ult-h">Governo Trump propõe definição federal de ultraprocessados e merenda escolar sem adoçantes artificiais</h3><p class="ult-dek">Propostas de Kennedy Jr. e Brooke Rollins passam por consulta pública; mudanças na merenda devem custar de US$ 4 bi a US$ 8 bi em cinco anos.</p></div><img class="ult-thumb" src="img/2026-12-03/ultimas-4.jpg?v=5f4b170f" alt="Painel com o lema Make America Healthy Again ao lado da bandeira dos Estados Unidos" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-03/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-03T08:00-03:00">08:00</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Facções criminosas já estão em mais da metade das cidades da Amazônia Legal, aponta estudo</h3><p class="ult-dek">Levantamento do Fórum Brasileiro de Segurança Pública identificou grupos em 423 dos 773 municípios da região, mais que o dobro de 2023.</p></div><img class="ult-thumb" src="img/2026-12-03/ultimas-3.jpg?v=22b26ae1" alt="Barcos e balsas em um rio da Amazônia" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-03/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-03T07:33-03:00">07:33</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Operação contra pirataria digital em 11 países bloqueia 2,7 mil sites e atinge 4,2 mil canais do Telegram</h3><p class="ult-dek">Nona fase da Operação 404, do Ministério da Justiça, cumpre 90 mandados de busca e afeta 24,6 milhões de usuários.</p></div><img class="ult-thumb" src="img/2026-12-03/ultimas-2.jpg?v=f06f1ee6" alt="Mãos digitando em um teclado de computador" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-03/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-03T06:21-03:00">06:21</time> · <span class="ult-src">g1/AFP</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Ex-general que liderou tentativa de golpe de 2024 na Bolívia é condenado a 15 anos de prisão</h3><p class="ult-dek">Juan José Zúñiga foi considerado culpado por levante armado; ele diz que agiu a mando do então presidente Luis Arce.</p></div><img class="ult-thumb" src="img/2026-12-03/ultimas-1.jpg?v=790e28c8" alt="Juan José Zúñiga é apresentado por policiais após a prisão, em La Paz, em 2024" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
