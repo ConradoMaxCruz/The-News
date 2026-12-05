@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261205055759"/>
+<link rel="stylesheet" href="styles.css?v=20261205081550"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261205055759"/>
+<meta name="edition-version" content="20261205081550"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-05T05:57-03:00">05:57</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-05T08:15-03:00">08:15</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Sábado, 5 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-05T05:57-03:00">05:57</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-05T08:15-03:00">08:15</time></span>
     <span>Nº 076</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-05/ultimas-4.html"><time>07:30</time><span>Ataque russo com mísseis e drones mata quatro na Ucrânia e fecha barragem de Kaniv, no rio Dnipro</span></a></li><li><a href="materias/2026-12-05/ultimas-3.html"><time>05:42</time><span>Binance lança programa de US$ 10 milhões para proteger criptomoedas de ameaças trazidas pela IA</span></a></li><li><a href="materias/2026-12-05/ultimas-2.html"><time>05:00</time><span>Cargas de fentanil que saíram de São Paulo são apreendidas em Moçambique, e MP investiga rota africana</span></a></li><li><a href="materias/2026-12-05/ultimas-1.html"><time>04:05</time><span>STF já tem cinco votos para validar a Lei da Dosimetria, mas Moraes aponta limites para reduzir penas da trama golpista</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-05/ultimas-4.html"><time>07:30</time><span>Ataque russo com mísseis e drones mata quatro na Ucrânia e fecha barragem de Kaniv, no rio Dnipro</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-05/ultimas-3.html"><time>05:42</time><span>Binance lança programa de US$ 10 milhões para proteger criptomoedas de ameaças trazidas pela IA</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-05/ultimas-2.html"><time>05:00</time><span>Cargas de fentanil que saíram de São Paulo são apreendidas em Moçambique, e MP investiga rota africana</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-05/ultimas-1.html"><time>04:05</time><span>STF já tem cinco votos para validar a Lei da Dosimetria, mas Moraes aponta limites para reduzir penas da trama golpista</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:15</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,31 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:57</span>
+        <span class="live-when">até as 08:15</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-05/capa-1.html"><img class="dq-thumb" src="img/2026-12-05/capa.jpg?v=176ce7ee" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Lula ameaça negociar sozinho e rever regras do Mercosul; Milei assume o bloco pregando liberdade para acordos individuais</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-05/ultimas-1.html"><img class="dq-thumb" src="img/2026-12-05/ultimas-1.jpg?v=9de22ad6" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">STF já tem cinco votos para validar a Lei da Dosimetria, mas Moraes aponta limites para reduzir penas da trama golpista</span><span class="pr-meta">CNN Brasil · 04:05</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-05/brasil-1.html"><img class="dq-thumb" src="img/2026-12-05/card-brasil-1.jpg?v=ab8dc25b" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">PGR denuncia ex-presidente do INSS e mais 19 na primeira acusação formal da Operação Sem Desconto</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-05/mundo-1.html"><img class="dq-thumb" src="img/2026-12-05/card-mundo-1.jpg?v=a0742384" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-05/ia-1.html"><img class="dq-thumb" src="img/2026-12-05/card-ia-1.jpg?v=5143c5e1" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Hackers ligados à China usaram ferramenta de IA para invadir sistemas de várias agências dos EUA, incluindo CIA e FBI</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-05/ciencia-1.html"><img class="dq-thumb" src="img/2026-12-05/card-ciencia-1.jpg?v=eb97e712" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Ciência</span><span class="pr-h">El Niño é o mais intenso já registrado e leva novembro a passar pela primeira vez de 2 °C acima da era pré-industrial</span><span class="pr-meta">g1 (BBC)</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-05/tecnologia-1.html"><img class="dq-thumb" src="img/2026-12-05/card-tecnologia-1.jpg?v=c760123f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">TSMC anuncia mais US$ 100 bilhões para fabricar chips nos EUA, e investimento no país chega a US$ 365 bilhões</span><span class="pr-meta">Olhar Digital</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-05/ultimas-4.html"><img class="dq-thumb" src="img/2026-12-05/ultimas-4.jpg?v=72c9c319" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Ataque russo com mísseis e drones mata quatro na Ucrânia e fecha barragem de Kaniv, no rio Dnipro</span><span class="pr-meta">Reuters · 07:30</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:15</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-05/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-05T07:30-03:00">07:30</time> · <span class="ult-src">Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Ataque russo com mísseis e drones mata quatro na Ucrânia e fecha barragem de Kaniv, no rio Dnipro</h3><p class="ult-dek">Zelensky disse que os 25 mísseis de cruzeiro foram abatidos, mas mísseis balísticos atingiram Kiev e Kaniv; a barragem, única ligação rodoviária da cidade sobre o rio, foi fechada.</p></div><img class="ult-thumb" src="img/2026-12-05/ultimas-4.jpg?v=72c9c319" alt="Kaniv, na Ucrânia, após ataque russo" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-05/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-05T05:42-03:00">05:42</time> · <span class="ult-src">g1/Reuters</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Binance lança programa de US$ 10 milhões para proteger criptomoedas de ameaças trazidas pela IA</h3><p class="ult-dek">Maior corretora de criptomoedas do mundo vai financiar pesquisas e ferramentas de segurança e apoiar iniciativas de criptografia pós-quântica.</p></div><img class="ult-thumb" src="img/2026-12-05/ultimas-3.jpg?v=f4b68117" alt="Ilustração com o logotipo da Binance" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-05/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-05T05:00-03:00">05:00</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Cargas de fentanil que saíram de São Paulo são apreendidas em Moçambique, e MP investiga rota africana</h3><p class="ult-dek">Promotor Lincoln Gakiya diz que autoridades de Moçambique estão preocupadas com o aumento das apreensões; envolvimento do PCC ainda não foi comprovado.</p></div><img class="ult-thumb" src="img/2026-12-05/ultimas-2.jpg?v=5f4ef197" alt="Apreensão de fentanil em Moçambique" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-05/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-05T04:05-03:00">04:05</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">STF já tem cinco votos para validar a Lei da Dosimetria, mas Moraes aponta limites para reduzir penas da trama golpista</h3><p class="ult-dek">Relator votou pela validade integral da lei aprovada pelo Congresso, mas defendeu análise individual de cada condenado; Toffoli, Gilmar, Zanin e Nunes Marques o acompanharam.</p></div><img class="ult-thumb" src="img/2026-12-05/ultimas-1.jpg?v=9de22ad6" alt="Ministro Alexandre de Moraes em sessão plenária do STF" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
