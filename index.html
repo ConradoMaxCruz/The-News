@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261208060023"/>
+<link rel="stylesheet" href="styles.css?v=20261208081344"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261208060023"/>
+<meta name="edition-version" content="20261208081344"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-08T06:00-03:00">06:00</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-08T08:13-03:00">08:13</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Terça-feira, 8 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-08T06:00-03:00">06:00</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-08T08:13-03:00">08:13</time></span>
     <span>Nº 079</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-08/ultimas-5.html"><time>08:02</time><span>Superávit comercial da China chega a US$ 1,16 trilhão em 11 meses e pressiona novo encontro entre Xi e Trump</span></a></li><li><a href="materias/2026-12-08/ultimas-4.html"><time>07:06</time><span>Zelensky chega à Finlândia para cúpula sobre abrigos civis e conversa com Stubb, interlocutor próximo de Trump</span></a></li><li><a href="materias/2026-12-08/ultimas-3.html"><time>06:36</time><span>Tesouro fará a primeira emissão de títulos do Brasil na China, de até 5 bilhões de iuanes (cerca de R$ 4,2 bi)</span></a></li><li><a href="materias/2026-12-08/ultimas-2.html"><time>06:35</time><span>Extrema direita fica a um voto de eleger governador na Saxônia-Anhalt, e nova votação ocorre em até sete dias</span></a></li><li><a href="materias/2026-12-08/ultimas-1.html"><time>06:00</time><span>Memorando entre a Prodam, empresa da Prefeitura de SP, e a OpenAI prevê possível troca de dados confidenciais</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-08/ultimas-5.html"><time>08:02</time><span>Superávit comercial da China chega a US$ 1,16 trilhão em 11 meses e pressiona novo encontro entre Xi e Trump</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-08/ultimas-4.html"><time>07:06</time><span>Zelensky chega à Finlândia para cúpula sobre abrigos civis e conversa com Stubb, interlocutor próximo de Trump</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-08/ultimas-3.html"><time>06:36</time><span>Tesouro fará a primeira emissão de títulos do Brasil na China, de até 5 bilhões de iuanes (cerca de R$ 4,2 bi)</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-08/ultimas-2.html"><time>06:35</time><span>Extrema direita fica a um voto de eleger governador na Saxônia-Anhalt, e nova votação ocorre em até sete dias</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-08/ultimas-1.html"><time>06:00</time><span>Memorando entre a Prodam, empresa da Prefeitura de SP, e a OpenAI prevê possível troca de dados confidenciais</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:13</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 06:00</span>
+        <span class="live-when">até as 08:13</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-08/capa-1.html"><img class="dq-thumb" src="img/2026-12-08/capa.jpg?v=5fc23deb" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Câmara deve votar hoje, em comissão, PEC que reduz a maioridade penal para 16 anos em todos os crimes</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-08/mundo-1.html"><img class="dq-thumb" src="img/2026-12-08/card-mundo-1.jpg?v=6da0c5d2" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Extrema direita pode chegar hoje ao governo de um estado alemão pela primeira vez desde a Segunda Guerra</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-08/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-08/ultimas-2.jpg?v=5d0e6e60" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Extrema direita fica a um voto de eleger governador na Saxônia-Anhalt, e nova votação ocorre em até sete dias</span><span class="pr-meta">g1 · 06:35</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-08/brasil-1.html"><img class="dq-thumb" src="img/2026-12-08/card-brasil-1.jpg?v=bdc08ba0" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Governo propõe imposto de 5% sobre a receita de big techs, e projeto deve ser discutido hoje pelos líderes da Câmara</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-08/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-08/ultimas-3.jpg?v=47f36a71" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Tesouro fará a primeira emissão de títulos do Brasil na China, de até 5 bilhões de iuanes (cerca de R$ 4,2 bi)</span><span class="pr-meta">Folha de S.Paulo / InfoMoney · 06:36</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-08/ia-1.html"><img class="dq-thumb" src="img/2026-12-08/card-ia-1.jpg?v=21c8996f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">New York Times processa SpaceX, de Elon Musk, e acusa o Grok de copiar milhões de artigos</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-08/tecnologia-1.html"><img class="dq-thumb" src="img/2026-12-08/card-tecnologia-1.jpg?v=211cd3ec" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">Reino Unido proibirá redes sociais para menores de 16 anos a partir de 26 de maio de 2027; veja como vai funcionar</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-08/brasil-2.html"><img class="dq-thumb" src="img/2026-12-08/card-brasil-2.jpg?v=0cad1573" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Regras do STF para limitar penduricalhos acabaram elevando o salário de quase metade dos juízes federais</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-08/ultimas-5.html"><img class="dq-thumb" src="img/2026-12-08/ultimas-5.jpg?v=2a2f92d7" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Superávit comercial da China chega a US$ 1,16 trilhão em 11 meses e pressiona novo encontro entre Xi e Trump</span><span class="pr-meta">g1 / Reuters · 08:02</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:13</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-08/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-08T08:02-03:00">08:02</time> · <span class="ult-src">g1 / Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Superávit comercial da China chega a US$ 1,16 trilhão em 11 meses e pressiona novo encontro entre Xi e Trump</h3><p class="ult-dek">As exportações chinesas cresceram 30,2% em novembro, puxadas pela demanda ligada à inteligência artificial, a uma semana da cúpula em Miami e perto do fim da trégua tarifária.</p></div><img class="ult-thumb" src="img/2026-12-08/ultimas-5.jpg?v=2a2f92d7" alt="Donald Trump e Xi Jinping no aeroporto de Shenzhen" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-08/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-08T07:06-03:00">07:06</time> · <span class="ult-src">CNN Brasil / Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Zelensky chega à Finlândia para cúpula sobre abrigos civis e conversa com Stubb, interlocutor próximo de Trump</h3><p class="ult-dek">O encontro perto de Helsinque reúne cerca de duas dezenas de países e a União Europeia para reforçar a proteção da população ucraniana antes do inverno.</p></div><img class="ult-thumb" src="img/2026-12-08/ultimas-4.jpg?v=998574d5" alt="Volodymyr Zelensky em Berlim" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-08/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-08T06:36-03:00">06:36</time> · <span class="ult-src">Folha de S.Paulo / InfoMoney</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Tesouro fará a primeira emissão de títulos do Brasil na China, de até 5 bilhões de iuanes (cerca de R$ 4,2 bi)</h3><p class="ult-dek">Os chamados panda bonds terão prazos de três e cinco anos, com ofertas até 10 de dezembro e liquidação no dia 17; uma agência chinesa deu nota AAA ao Brasil.</p></div><img class="ult-thumb" src="img/2026-12-08/ultimas-3.jpg?v=47f36a71" alt="Xi Jinping e Lula durante encontro em Pequim" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-08/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-08T06:35-03:00">06:35</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Extrema direita fica a um voto de eleger governador na Saxônia-Anhalt, e nova votação ocorre em até sete dias</h3><p class="ult-dek">Nenhum candidato obteve maioria absoluta no Parlamento estadual; se vencer o próximo turno, a AfD assumirá o primeiro governo de extrema direita na Alemanha desde a era nazista.</p></div><img class="ult-thumb" src="img/2026-12-08/ultimas-2.jpg?v=5d0e6e60" alt="Ulrich Siegmund, candidato da AfD, durante votação no Parlamento da Saxônia-Anhalt" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-08/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-08T06:00-03:00">06:00</time> · <span class="ult-src">Folha de S.Paulo</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Memorando entre a Prodam, empresa da Prefeitura de SP, e a OpenAI prevê possível troca de dados confidenciais</h3><p class="ult-dek">O documento, obtido via Lei de Acesso à Informação, cita até dados pessoais protegidos pela LGPD; a Prodam diz que nada foi compartilhado e que ainda não há contrato.</p></div><img class="ult-thumb" src="img/2026-12-08/ultimas-1.jpg?v=eb5cf2f4" alt="Edifício Matarazzo, sede da Prefeitura de São Paulo" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
