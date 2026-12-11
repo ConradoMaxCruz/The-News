@@ -1,15 +1,15 @@
 [
   {
     "label": "Ibovespa",
-    "price": "165.566",
-    "chg": "-1,51%",
-    "text": "165.566pts"
+    "price": "166.531",
+    "chg": "+0,58%",
+    "text": "166.531pts"
   },
   {
     "label": "DÓLAR",
-    "price": "5,78",
-    "chg": "+1,69%",
-    "text": "R$5,78"
+    "price": "5,74",
+    "chg": "-0,71%",
+    "text": "R$5,74"
   },
   {
     "label": "PETR4",
@@ -79,9 +79,9 @@
   },
   {
     "label": "SUZB3",
-    "price": "50,34",
-    "chg": "-0,45%",
-    "text": "R$50,34"
+    "price": "50,45",
+    "chg": "+0,22%",
+    "text": "R$50,45"
   },
   {
     "label": "PRIO3",
