@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261214060136"/>
+<link rel="stylesheet" href="styles.css?v=20261214081212"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261214060136"/>
+<meta name="edition-version" content="20261214081212"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-14T06:01-03:00">06:01</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-14T08:11-03:00">08:11</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Segunda-feira, 14 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-14T06:01-03:00">06:01</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-14T08:11-03:00">08:11</time></span>
     <span>Nº 085</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-14/ultimas-5.html"><time>08:00</time><span>Fachin vota para proibir delegados e policiais nos gabinetes do STF; Mendonça pede vista e suspende o julgamento</span></a></li><li><a href="materias/2026-12-14/ultimas-4.html"><time>07:08</time><span>Pedido de passaporte passa a exigir formulário preenchido com conta Gov.br a partir de hoje</span></a></li><li><a href="materias/2026-12-14/ultimas-3.html"><time>07:00</time><span>Infraestrutura tem &#x27;supersemana&#x27; de leilões antes do Natal, com R$ 21,8 bilhões em investimentos previstos</span></a></li><li><a href="materias/2026-12-14/ultimas-2.html"><time>06:32</time><span>Reino Unido acusa a Rússia de ataque cibernético contra seu setor de energia e anuncia sanções; Kremlin nega</span></a></li><li><a href="materias/2026-12-14/ultimas-1.html"><time>06:27</time><span>OpenAI defende a segurança do GPT-6.3 Astra, seu novo modelo, em meio a pedidos para desacelerar a corrida da IA</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-14/ultimas-5.html"><time>08:00</time><span>Fachin vota para proibir delegados e policiais nos gabinetes do STF; Mendonça pede vista e suspende o julgamento</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-14/ultimas-4.html"><time>07:08</time><span>Pedido de passaporte passa a exigir formulário preenchido com conta Gov.br a partir de hoje</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-14/ultimas-3.html"><time>07:00</time><span>Infraestrutura tem &#x27;supersemana&#x27; de leilões antes do Natal, com R$ 21,8 bilhões em investimentos previstos</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-14/ultimas-2.html"><time>06:32</time><span>Reino Unido acusa a Rússia de ataque cibernético contra seu setor de energia e anuncia sanções; Kremlin nega</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-14/ultimas-1.html"><time>06:27</time><span>OpenAI defende a segurança do GPT-6.3 Astra, seu novo modelo, em meio a pedidos para desacelerar a corrida da IA</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:11</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 06:01</span>
+        <span class="live-when">até as 08:11</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-14/capa-1.html"><img class="dq-thumb" src="img/2026-12-14/capa.jpg?v=c3217060" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Cúpula do G20 começa hoje em Miami, com o Brasil disposto a liderar a resistência à agenda de Trump</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-14/brasil-1.html"><img class="dq-thumb" src="img/2026-12-14/card-brasil-1.jpg?v=cac5a0c0" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">STF começa a julgar hoje se mantém o início da escala 5x2 na quarta-feira (16); voto de Dino é pela manutenção</span><span class="pr-meta">CNN Brasil</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-14/mundo-1.html"><img class="dq-thumb" src="img/2026-12-14/card-mundo-1.jpg?v=e2340d22" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Terremoto no noroeste da China deixa ao menos 61 mortos, e frio abaixo de zero dificulta o resgate</span><span class="pr-meta">CNN Brasil</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-14/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-14/ultimas-2.jpg?v=b7879da6" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Reino Unido acusa a Rússia de ataque cibernético contra seu setor de energia e anuncia sanções; Kremlin nega</span><span class="pr-meta">g1 · 06:32</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-14/ultimas-5.html"><img class="dq-thumb" src="img/2026-12-14/ultimas-5.jpg?v=c5d917ed" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Fachin vota para proibir delegados e policiais nos gabinetes do STF; Mendonça pede vista e suspende o julgamento</span><span class="pr-meta">g1 · 08:00</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-14/brasil-2.html"><img class="dq-thumb" src="img/2026-12-14/card-brasil-2.jpg?v=1f2753da" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Congresso tenta votar nesta semana o Orçamento de 2027, já com os efeitos do pacote de ajuste fiscal</span><span class="pr-meta">CNN Brasil</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-14/ia-1.html"><img class="dq-thumb" src="img/2026-12-14/card-ia-1.jpg?v=b8c7e286" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Comandos ocultos para enganar ferramentas de IA em petições já rendem multas no STF, no STJ e em tribunais de 13 estados</span><span class="pr-meta">Folha</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-14/saude-1.html"><img class="dq-thumb" src="img/2026-12-14/card-saude-1.jpg?v=070c54b6" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Pacientes com câncer recorrem à Justiça para obter a terapia CAR-T; ações contra planos saltaram de 4 para 67 em três anos</span><span class="pr-meta">Folha</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-14/ultimas-1.html"><img class="dq-thumb" src="img/2026-12-14/ultimas-1.jpg?v=78495522" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">OpenAI defende a segurança do GPT-6.3 Astra, seu novo modelo, em meio a pedidos para desacelerar a corrida da IA</span><span class="pr-meta">Euronews · 06:27</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:11</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-14/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-14T08:00-03:00">08:00</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Fachin vota para proibir delegados e policiais nos gabinetes do STF; Mendonça pede vista e suspende o julgamento</h3><p class="ult-dek">O presidente do Supremo votou pela proibição; Fux abriu divergência com uma proposta alternativa, e a análise ficou parada após o pedido de vista.</p></div><img class="ult-thumb" src="img/2026-12-14/ultimas-5.jpg?v=c5d917ed" alt="Ministro André Mendonça no plenário do STF" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-14/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-14T07:08-03:00">07:08</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Pedido de passaporte passa a exigir formulário preenchido com conta Gov.br a partir de hoje</h3><p class="ult-dek">A Polícia Federal lançou um novo formulário online; é preciso entrar com conta Gov.br nível bronze ou superior, inclusive para crianças.</p></div><img class="ult-thumb" src="img/2026-12-14/ultimas-4.jpg?v=070ae337" alt="Passaporte brasileiro" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-14/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-14T07:00-03:00">07:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Infraestrutura tem &#x27;supersemana&#x27; de leilões antes do Natal, com R$ 21,8 bilhões em investimentos previstos</h3><p class="ult-dek">Estão na agenda PPPs de esgoto da Cagece, o Corredor Minas-Rio, o aeroporto de Brasília e a Rota 2 de Julho, na Bahia; a Rota Agro Central foi suspensa.</p></div><img class="ult-thumb" src="img/2026-12-14/ultimas-3.jpg?v=0bfd2b3f" alt="Martelo de leilão da B3" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-14/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-14T06:32-03:00">06:32</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Reino Unido acusa a Rússia de ataque cibernético contra seu setor de energia e anuncia sanções; Kremlin nega</h3><p class="ult-dek">O premiê Andy Burnham disse ter &#x27;quase certeza&#x27; de que o serviço de segurança russo FSB está por trás do ataque, ocorrido em junho e de impacto limitado.</p></div><img class="ult-thumb" src="img/2026-12-14/ultimas-2.jpg?v=b7879da6" alt="Primeiro-ministro britânico Andy Burnham" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-14/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-14T06:27-03:00">06:27</time> · <span class="ult-src">Euronews</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">OpenAI defende a segurança do GPT-6.3 Astra, seu novo modelo, em meio a pedidos para desacelerar a corrida da IA</h3><p class="ult-dek">Lançado na sexta, o modelo generalista entende áudio e vídeo de forma nativa; a empresa diz que ele mantém os mesmos patamares de risco do antecessor.</p></div><img class="ult-thumb" src="img/2026-12-14/ultimas-1.jpg?v=78495522" alt="Logotipo da OpenAI em tela de celular" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
