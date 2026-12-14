@@ -1,14 +1,14 @@
 [
   {
     "label": "Ibovespa",
-    "price": "164,2 mil",
-    "chg": "-0,6%",
-    "text": "164,2 mil pts"
+    "price": "163,6 mil",
+    "chg": "-0,92%",
+    "text": "163,6 mil pts"
   },
   {
     "label": "DÓLAR",
     "price": "5,78",
-    "chg": "+0,55%",
+    "chg": "+0,66%",
     "text": "R$5,78"
   },
   {
@@ -19,9 +19,9 @@
   },
   {
     "label": "VALE3",
-    "price": "57,99",
-    "chg": "+1,15%",
-    "text": "R$57,99"
+    "price": "55,80",
+    "chg": "-3,78%",
+    "text": "R$55,80"
   },
   {
     "label": "ITUB4",
