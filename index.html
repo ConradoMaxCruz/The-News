@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261215055302"/>
+<link rel="stylesheet" href="styles.css?v=20261215081725"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261215055302"/>
+<meta name="edition-version" content="20261215081725"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-15T05:53-03:00">05:53</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-15T08:17-03:00">08:17</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Terça-feira, 15 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-15T05:53-03:00">05:53</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-15T08:17-03:00">08:17</time></span>
     <span>Nº 086</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-15/ultimas-5.html"><time>08:11</time><span>Índia e EUA fecham acordo comercial provisório, com meta de dobrar o comércio para US$ 500 bilhões até 2030</span></a></li><li><a href="materias/2026-12-15/ultimas-4.html"><time>08:08</time><span>Ata do Copom: BC vê expectativas de inflação mais altas e reforça firmeza para manter juros restritivos</span></a></li><li><a href="materias/2026-12-15/ultimas-3.html"><time>08:04</time><span>PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero, do caso Master</span></a></li><li><a href="materias/2026-12-15/ultimas-2.html"><time>08:03</time><span>AstraZeneca vai comprar a Rhythm, fabricante de remédios contra obesidade, por até US$ 11,2 bilhões</span></a></li><li><a href="materias/2026-12-15/ultimas-1.html"><time>06:35</time><span>Nvidia suspende envios à China de chips de IA que cumprem as regras de exportação dos EUA</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-15/ultimas-5.html"><time>08:11</time><span>Índia e EUA fecham acordo comercial provisório, com meta de dobrar o comércio para US$ 500 bilhões até 2030</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-15/ultimas-4.html"><time>08:08</time><span>Ata do Copom: BC vê expectativas de inflação mais altas e reforça firmeza para manter juros restritivos</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-15/ultimas-3.html"><time>08:04</time><span>PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero, do caso Master</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-15/ultimas-2.html"><time>08:03</time><span>AstraZeneca vai comprar a Rhythm, fabricante de remédios contra obesidade, por até US$ 11,2 bilhões</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-15/ultimas-1.html"><time>06:35</time><span>Nvidia suspende envios à China de chips de IA que cumprem as regras de exportação dos EUA</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:17</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:53</span>
+        <span class="live-when">até as 08:17</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-15/capa-1.html"><img class="dq-thumb" src="img/2026-12-15/capa.jpg?v=34dde3b4" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Brasil se despede de Raoni: velório do cacique kayapó segue hoje na aldeia Piaraçu, em Mato Grosso</span><span class="pr-meta">CNN Brasil</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-15/mundo-1.html"><img class="dq-thumb" src="img/2026-12-15/card-mundo-1.jpg?v=a85a23ce" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">No G20, líderes europeus confrontam Putin e cobram o fim da guerra na Ucrânia</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-15/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-15/ultimas-3.jpg?v=641cf056" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero, do caso Master</span><span class="pr-meta">g1 · 08:04</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-15/ultimas-4.html"><img class="dq-thumb" src="img/2026-12-15/ultimas-4.jpg?v=df5301c1" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Ata do Copom: BC vê expectativas de inflação mais altas e reforça firmeza para manter juros restritivos</span><span class="pr-meta">g1 · 08:08</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-15/brasil-1.html"><img class="dq-thumb" src="img/2026-12-15/card-brasil-1.jpg?v=a5f0a2a3" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">STF conclui hoje julgamento da escala 5x2, com placar de 4 a 0 para manter a transição a partir de quarta</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-15/brasil-2.html"><img class="dq-thumb" src="img/2026-12-15/card-brasil-2.jpg?v=8d0a45be" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Crise do BRB: Fazenda, Banco Central, Caixa e FGC se reúnem hoje com a governadora do DF em busca de solução</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-15/ia-1.html"><img class="dq-thumb" src="img/2026-12-15/card-ia-1.jpg?v=985a5fee" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Balanço da Oracle alivia temores sobre o boom da IA, e futuros de Nova York sobem; bitcoin cai 5%</span><span class="pr-meta">InfoMoney</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-15/saude-1.html"><img class="dq-thumb" src="img/2026-12-15/card-saude-1.jpg?v=e4fa0027" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Dengue em 2027: El Niño sem precedentes pode levar o pico de casos a abril, com até 90 mil registros por semana</span><span class="pr-meta">CNN Brasil</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-15/mundo-1.html"><img class="dq-thumb" src="img/2026-12-15/card-mundo-1.jpg?v=a85a23ce" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">No G20, líderes europeus confrontam Putin e cobram o fim da guerra na Ucrânia</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-15/ultimas-1.html"><img class="dq-thumb" src="img/2026-12-15/ultimas-1.jpg?v=afe026c2" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Nvidia suspende envios à China de chips de IA que cumprem as regras de exportação dos EUA</span><span class="pr-meta">InfoMoney / Reuters · 06:35</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:17</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-15/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-15T08:11-03:00">08:11</time> · <span class="ult-src">g1 / Reuters</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Índia e EUA fecham acordo comercial provisório, com meta de dobrar o comércio para US$ 500 bilhões até 2030</h3><p class="ult-dek">Trump e Modi acertaram no G20 uma tarifa-base de 17% para produtos indianos, em troca de cortes de tarifas e mais compras de bens americanos.</p></div><img class="ult-thumb" src="img/2026-12-15/ultimas-5.jpg?v=979c0739" alt="Bandeiras da Índia e dos EUA (foto Reuters, via InfoMoney)" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-15/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-15T08:08-03:00">08:08</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Ata do Copom: BC vê expectativas de inflação mais altas e reforça firmeza para manter juros restritivos</h3><p class="ult-dek">No documento da reunião que manteve a Selic em 13,75%, o Banco Central diz que expectativas desancoradas exigem juros altos por mais tempo.</p></div><img class="ult-thumb" src="img/2026-12-15/ultimas-4.jpg?v=df5301c1" alt="Notas de real (foto Reuters, via InfoMoney)" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-15/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-15T08:04-03:00">08:04</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero, do caso Master</h3><p class="ult-dek">A 12ª fase da operação cumpre 11 mandados de busca autorizados pelo STF em cinco unidades da federação.</p></div><img class="ult-thumb" src="img/2026-12-15/ultimas-3.jpg?v=641cf056" alt="Ibaneis Rocha (imagem: TV Globo)" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-15/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-15T08:03-03:00">08:03</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Saúde</span></div><h3 class="ult-h">AstraZeneca vai comprar a Rhythm, fabricante de remédios contra obesidade, por até US$ 11,2 bilhões</h3><p class="ult-dek">É a maior aquisição da farmacêutica desde a Alexion, em 2021, e reforça sua aposta em doenças raras e no mercado de perda de peso.</p></div><img class="ult-thumb" src="img/2026-12-15/ultimas-2.jpg?v=68668562" alt="Prédio da AstraZeneca em Macclesfield, no Reino Unido (foto Reuters)" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-15/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-15T06:35-03:00">06:35</time> · <span class="ult-src">InfoMoney / Reuters</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Nvidia suspende envios à China de chips de IA que cumprem as regras de exportação dos EUA</h3><p class="ult-dek">A pausa atinge quatro produtos, entre eles L20, RTX Pro 5000 e RTX Pro 6000D, e marca uma virada na estratégia da empresa para o mercado chinês.</p></div><img class="ult-thumb" src="img/2026-12-15/ultimas-1.jpg?v=afe026c2" alt="Nvidia (imagem via InfoMoney)" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
