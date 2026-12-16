@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261216055833"/>
+<link rel="stylesheet" href="styles.css?v=20261216080922"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261216055833"/>
+<meta name="edition-version" content="20261216080922"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-16T05:58-03:00">05:58</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-16T08:09-03:00">08:09</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Quarta-feira, 16 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-16T05:58-03:00">05:58</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-16T08:09-03:00">08:09</time></span>
     <span>Nº 087</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-16/ultimas-5.html"><time>08:05</time><span>Governo Trump planeja enviar centenas de militares a Guantánamo para exercícios, diz imprensa dos EUA</span></a></li><li><a href="materias/2026-12-16/ultimas-4.html"><time>07:37</time><span>Rússia e Ucrânia concluem a maior troca de prisioneiros da guerra, com cerca de 1.700 militares de cada lado</span></a></li><li><a href="materias/2026-12-16/ultimas-3.html"><time>07:01</time><span>Pesquisa AtlasIntel/Bloomberg: desaprovação a Lula sobe para 50,5%, e aprovação cai para 46,8%</span></a></li><li><a href="materias/2026-12-16/ultimas-2.html"><time>06:15</time><span>Coreia do Norte dispara mísseis balísticos pela terceira vez em uma semana, diz Coreia do Sul</span></a></li><li><a href="materias/2026-12-16/ultimas-1.html"><time>06:00</time><span>Ferramentas de IA apontam possíveis erros ou fraudes em centenas de artigos científicos</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-16/ultimas-5.html"><time>08:05</time><span>Governo Trump planeja enviar centenas de militares a Guantánamo para exercícios, diz imprensa dos EUA</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-16/ultimas-4.html"><time>07:37</time><span>Rússia e Ucrânia concluem a maior troca de prisioneiros da guerra, com cerca de 1.700 militares de cada lado</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-16/ultimas-3.html"><time>07:01</time><span>Pesquisa AtlasIntel/Bloomberg: desaprovação a Lula sobe para 50,5%, e aprovação cai para 46,8%</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-16/ultimas-2.html"><time>06:15</time><span>Coreia do Norte dispara mísseis balísticos pela terceira vez em uma semana, diz Coreia do Sul</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-16/ultimas-1.html"><time>06:00</time><span>Ferramentas de IA apontam possíveis erros ou fraudes em centenas de artigos científicos</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:09</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:58</span>
+        <span class="live-when">até as 08:09</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-16/capa-1.html"><img class="dq-thumb" src="img/2026-12-16/capa.jpg?v=404c8d0a" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Escala 5x2 começa a valer hoje: jornada cai para 42 horas semanais, com dois dias de descanso e sem corte de salário</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-16/mundo-1.html"><img class="dq-thumb" src="img/2026-12-16/card-mundo-1.jpg?v=e7e78179" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Ataque russo com mísseis mata sete pessoas em Kiev, e Zelensky acusa Moscou de barrar a paz</span><span class="pr-meta">CNN Brasil</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-16/brasil-1.html"><img class="dq-thumb" src="img/2026-12-16/card-brasil-1.jpg?v=f2e4ff9d" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Com aval do STF à Lei da Dosimetria, Bolsonaro e outros condenados pelo 8 de Janeiro podem pedir redução de penas</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-16/brasil-2.html"><img class="dq-thumb" src="img/2026-12-16/card-brasil-2.jpg?v=776034cb" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Câmara aprova texto-base da MP que cria o Desenrola Brasil 3.0, com prorrogação do Gás do Povo</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-16/ultimas-4.html"><img class="dq-thumb" src="img/2026-12-16/ultimas-4.jpg?v=536dd358" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Rússia e Ucrânia concluem a maior troca de prisioneiros da guerra, com cerca de 1.700 militares de cada lado</span><span class="pr-meta">Folha · 07:37</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-16/ultimas-5.html"><img class="dq-thumb" src="img/2026-12-16/ultimas-5.jpg?v=c98c6299" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Governo Trump planeja enviar centenas de militares a Guantánamo para exercícios, diz imprensa dos EUA</span><span class="pr-meta">g1 · 08:05</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-16/ia-1.html"><img class="dq-thumb" src="img/2026-12-16/card-ia-1.jpg?v=46149f8d" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Está falando com uma pessoa ou com um robô? Marco da IA prevê aviso obrigatório em interações automatizadas</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-16/saude-1.html"><img class="dq-thumb" src="img/2026-12-16/card-saude-1.jpg?v=8d583d69" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">FDA aprova o Galleri, primeiro exame de sangue que busca sinais de dezenas de tipos de câncer</span><span class="pr-meta">g1</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:09</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-16/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-16T08:05-03:00">08:05</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Governo Trump planeja enviar centenas de militares a Guantánamo para exercícios, diz imprensa dos EUA</h3><p class="ult-dek">Segundo a NBC News, forças especiais e tropas da Guarda Nacional devem treinar na base em Cuba nas próximas semanas; nenhuma operação contra a ilha foi ordenada.</p></div><img class="ult-thumb" src="img/2026-12-16/ultimas-5.jpg?v=c98c6299" alt="Militares americanos em exercício na base de Guantánamo, em Cuba" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-16/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-16T07:37-03:00">07:37</time> · <span class="ult-src">Folha</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Rússia e Ucrânia concluem a maior troca de prisioneiros da guerra, com cerca de 1.700 militares de cada lado</h3><p class="ult-dek">A troca, coordenada pelos EUA com apoio dos Emirados Árabes, acontece via Belarus; durante a noite, mísseis russos mataram ao menos 7 pessoas em Kiev.</p></div><img class="ult-thumb" src="img/2026-12-16/ultimas-4.jpg?v=536dd358" alt="Ônibus com prisioneiros de guerra se preparam para deixar Gomel, em Belarus, rumo à Ucrânia" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-16/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-16T07:01-03:00">07:01</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Pesquisa AtlasIntel/Bloomberg: desaprovação a Lula sobe para 50,5%, e aprovação cai para 46,8%</h3><p class="ult-dek">No levantamento anterior, do começo do mês, a desaprovação era de 49,2% e a aprovação, de 48%; Sul e Sudeste têm os maiores índices de reprovação.</p></div><img class="ult-thumb" src="img/2026-12-16/ultimas-3.jpg?v=dd21a54c" alt="O presidente Luiz Inácio Lula da Silva" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-16/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-16T06:15-03:00">06:15</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Coreia do Norte dispara mísseis balísticos pela terceira vez em uma semana, diz Coreia do Sul</h3><p class="ult-dek">Os projéteis de curto alcance saíram da costa noroeste rumo ao Mar Amarelo, um dia depois de Pyongyang anunciar a aceleração de seu programa nuclear.</p></div><img class="ult-thumb" src="img/2026-12-16/ultimas-2.jpg?v=591e480d" alt="Kim Jong-un visita instalação de enriquecimento de urânio, em imagem divulgada pela mídia estatal norte-coreana" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-16/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-16T06:00-03:00">06:00</time> · <span class="ult-src">Folha</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Ferramentas de IA apontam possíveis erros ou fraudes em centenas de artigos científicos</h3><p class="ult-dek">A startup Blacklight Science listou 500 estudos, um deles de um Nobel, com sequências de números aleatórios apresentadas como dados; as suspeitas ainda precisam ser verificadas.</p></div><img class="ult-thumb" src="img/2026-12-16/ultimas-1.jpg?v=cda2febd" alt="Pesquisadora em laboratório" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
