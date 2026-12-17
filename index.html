@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261217060208"/>
+<link rel="stylesheet" href="styles.css?v=20261217081912"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261217060208"/>
+<meta name="edition-version" content="20261217081912"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-17T06:01-03:00">06:01</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-17T08:18-03:00">08:18</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Quinta-feira, 17 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-17T06:01-03:00">06:01</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-17T08:18-03:00">08:18</time></span>
     <span>Nº 088</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-17/ultimas-3.html"><time>06:27</time><span>Jardim Pantanal amanhece debaixo d&#x27;água após o Tietê transbordar; Inmet mantém alerta de chuva forte no Sudeste</span></a></li><li><a href="materias/2026-12-17/ultimas-2.html"><time>05:21</time><span>Cúpula relâmpago da UE celebra acordo com a Índia, e Hungria retira veto às etapas finais da adesão da Ucrânia</span></a></li><li><a href="materias/2026-12-17/ultimas-1.html"><time>05:03</time><span>Google vai pagar US$ 1 bilhão à FTC e deixar escolas e pais usarem a busca sem recursos de IA</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-17/ultimas-3.html"><time>06:27</time><span>Jardim Pantanal amanhece debaixo d&#x27;água após o Tietê transbordar; Inmet mantém alerta de chuva forte no Sudeste</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-17/ultimas-2.html"><time>05:21</time><span>Cúpula relâmpago da UE celebra acordo com a Índia, e Hungria retira veto às etapas finais da adesão da Ucrânia</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-17/ultimas-1.html"><time>05:03</time><span>Google vai pagar US$ 1 bilhão à FTC e deixar escolas e pais usarem a busca sem recursos de IA</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:18</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,30 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 06:01</span>
+        <span class="live-when">até as 08:18</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-17/capa-1.html"><img class="dq-thumb" src="img/2026-12-17/capa.jpg?v=feb63b02" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Brasil dos extremos: quase mil cidades têm a primavera mais chuvosa em 29 anos, enquanto 145 enfrentam seca histórica</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-17/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-17/ultimas-2.jpg?v=e9b11b7c" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Cúpula relâmpago da UE celebra acordo com a Índia, e Hungria retira veto às etapas finais da adesão da Ucrânia</span><span class="pr-meta">UOL | RFI · 05:21</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-17/mundo-1.html"><img class="dq-thumb" src="img/2026-12-17/card-mundo-1.jpg?v=5d4d8a39" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Trump veta projeto que obriga o governo a divulgar mais documentos do caso Epstein; Congresso pode derrubar o veto</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-17/brasil-1.html"><img class="dq-thumb" src="img/2026-12-17/card-brasil-1.jpg?v=b9d24f4c" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Aneel reduz em 27,7% a tarifa de Itaipu para 2027, e conta de luz pode ficar mais barata</span><span class="pr-meta">InfoMoney</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-17/brasil-3.html"><img class="dq-thumb" src="img/2026-12-17/card-brasil-3.jpg?v=91116d35" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Política</span><span class="pr-h">Após aval do STF à Lei da Dosimetria, defesa pede que pena de Bolsonaro caia de 27 para 22 anos</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-17/brasil-1.html"><img class="dq-thumb" src="img/2026-12-17/card-brasil-1.jpg?v=b9d24f4c" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Aneel reduz em 27,7% a tarifa de Itaipu para 2027, e conta de luz pode ficar mais barata</span><span class="pr-meta">InfoMoney</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-17/ia-1.html"><img class="dq-thumb" src="img/2026-12-17/card-ia-1.jpg?v=3860a045" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Justiça dos EUA autoriza venda da Character.AI por US$ 24,7 milhões, e destino dos chats privados entra em disputa</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-17/saude-1.html"><img class="dq-thumb" src="img/2026-12-17/card-saude-1.jpg?v=bcf96999" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Irmãs do Paraná que pararam de andar por doença genética raríssima melhoram com doses altas de vitaminas</span><span class="pr-meta">BBC News Brasil</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:18</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-17/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-17T06:27-03:00">06:27</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Jardim Pantanal amanhece debaixo d&#x27;água após o Tietê transbordar; Inmet mantém alerta de chuva forte no Sudeste</h3><p class="ult-dek">São Paulo somou 123 mm em 72 horas, o esperado para 20 dias de dezembro; RJ, MG e ES estão sob alerta laranja, com rajadas de até 100 km/h.</p></div><img class="ult-thumb" src="img/2026-12-17/ultimas-3.jpg?v=13e8b6d5" alt="Mapa da Climatempo com o risco de temporais no Brasil nesta quinta-feira (17)" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-17/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-17T05:21-03:00">05:21</time> · <span class="ult-src">UOL | RFI</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Cúpula relâmpago da UE celebra acordo com a Índia, e Hungria retira veto às etapas finais da adesão da Ucrânia</h3><p class="ult-dek">Encontro em Bruxelas durou cerca de uma hora: o orçamento 2028-2034 ficou para 21 de janeiro, mas os 27 se comprometeram a avançar nas negociações finais com Ucrânia e Moldávia.</p></div><img class="ult-thumb" src="img/2026-12-17/ultimas-2.jpg?v=e9b11b7c" alt="Ursula von der Leyen, António Costa e Narendra Modi em Bruxelas, na assinatura do acordo UE-Índia" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-17/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-17T05:03-03:00">05:03</time> · <span class="ult-src">Euronews</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Google vai pagar US$ 1 bilhão à FTC e deixar escolas e pais usarem a busca sem recursos de IA</h3><p class="ult-dek">Acordo encerra acusações de violação da lei americana de privacidade infantil (COPPA) e é o maior já fechado sob essa regra, segundo a agência.</p></div><img class="ult-thumb" src="img/2026-12-17/ultimas-1.jpg?v=97038c29" alt="Ilustração com o logotipo do Google (Reuters/Dado Ruvic)" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
