@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261218055737"/>
+<link rel="stylesheet" href="styles.css?v=20261218081150"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261218055737"/>
+<meta name="edition-version" content="20261218081150"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-18T05:57-03:00">05:57</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-18T08:11-03:00">08:11</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Sexta-feira, 18 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-18T05:57-03:00">05:57</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-18T08:11-03:00">08:11</time></span>
     <span>Nº 089</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-18/ultimas-6.html"><time>07:54</time><span>BC do Japão eleva juros a 1,5%, maior nível em 31 anos, e sinaliza novas altas</span></a></li><li><a href="materias/2026-12-18/ultimas-5.html"><time>07:40</time><span>Biolab compra MedQuímica da indiana Lupin para ampliar produção industrial no Brasil</span></a></li><li><a href="materias/2026-12-18/ultimas-4.html"><time>07:01</time><span>Consumo global de carvão deve bater recorde em 2026 com crise no Oriente Médio, diz AIE</span></a></li><li><a href="materias/2026-12-18/ultimas-3.html"><time>06:51</time><span>Elizabeth Holmes pede à Justiça dos EUA anulação da condenação por fraude na Theranos</span></a></li><li><a href="materias/2026-12-18/ultimas-2.html"><time>06:40</time><span>Congresso dos EUA aprova proibição da importação de carros chineses por pelo menos 15 anos</span></a></li><li><a href="materias/2026-12-18/ultimas-1.html"><time>06:35</time><span>Ferramenta online monitora aproximações de satélites Starlink, que manobram a cada 76 segundos</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-6.html"><time>07:54</time><span>BC do Japão eleva juros a 1,5%, maior nível em 31 anos, e sinaliza novas altas</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-5.html"><time>07:40</time><span>Biolab compra MedQuímica da indiana Lupin para ampliar produção industrial no Brasil</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-4.html"><time>07:01</time><span>Consumo global de carvão deve bater recorde em 2026 com crise no Oriente Médio, diz AIE</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-3.html"><time>06:51</time><span>Elizabeth Holmes pede à Justiça dos EUA anulação da condenação por fraude na Theranos</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-2.html"><time>06:40</time><span>Congresso dos EUA aprova proibição da importação de carros chineses por pelo menos 15 anos</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-18/ultimas-1.html"><time>06:35</time><span>Ferramenta online monitora aproximações de satélites Starlink, que manobram a cada 76 segundos</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:11</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,33 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:57</span>
+        <span class="live-when">até as 08:11</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-18/capa-1.html"><img class="dq-thumb" src="img/2026-12-18/capa.jpg?v=6ef7e650" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e verbas sob influência parlamentar</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-18/mundo-1.html"><img class="dq-thumb" src="img/2026-12-18/card-mundo-1.jpg?v=56c931ec" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Congresso dos EUA derruba veto de Trump e torna lei a divulgação de novos arquivos do caso Epstein</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-18/ultimas-6.html"><img class="dq-thumb" src="img/2026-12-18/ultimas-6.jpg?v=b88f3614" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">BC do Japão eleva juros a 1,5%, maior nível em 31 anos, e sinaliza novas altas</span><span class="pr-meta">InfoMoney · 07:54</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-18/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-18/ultimas-2.jpg?v=cdcabc70" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Congresso dos EUA aprova proibição da importação de carros chineses por pelo menos 15 anos</span><span class="pr-meta">g1 · 06:40</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-18/brasil-2.html"><img class="dq-thumb" src="img/2026-12-18/card-brasil-2.jpg?v=6a732001" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Maioria do STF rejeita adiar reforma tributária e mantém início da nova fase em janeiro de 2027</span><span class="pr-meta">Folha</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-18/brasil-3.html"><img class="dq-thumb" src="img/2026-12-18/card-brasil-3.jpg?v=eea3755f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Fux derruba liminar do TSE e restabelece diplomação de Deltan Dallagnol ao Senado pelo Paraná</span><span class="pr-meta">BBC News Brasil</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-18/mundo-1.html"><img class="dq-thumb" src="img/2026-12-18/card-mundo-1.jpg?v=56c931ec" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Congresso dos EUA derruba veto de Trump e torna lei a divulgação de novos arquivos do caso Epstein</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-18/ia-1.html"><img class="dq-thumb" src="img/2026-12-18/card-ia-1.jpg?v=fd5fae62" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">IA na matemática é eleita o maior avanço científico de 2026 pela revista Science</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-18/saude-3.html"><img class="dq-thumb" src="img/2026-12-18/card-saude-3.jpg?v=f35715ca" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Mpox: Ministério da Saúde inicia distribuição de 25 mil vacinas a 18 estados e pede mais 127 mil doses</span><span class="pr-meta">g1</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:11</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-6.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T07:54-03:00">07:54</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">BC do Japão eleva juros a 1,5%, maior nível em 31 anos, e sinaliza novas altas</h3><p class="ult-dek">Autoridade monetária japonesa subiu a taxa básica em 0,25 ponto por 7 votos a 2, mirando a inflação pressionada pela queda do iene.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-6.jpg?v=b88f3614" alt="Sede do Banco do Japão em Tóquio" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T07:40-03:00">07:40</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Biolab compra MedQuímica da indiana Lupin para ampliar produção industrial no Brasil</h3><p class="ult-dek">Acordo envolve a fábrica em Juiz de Fora (MG), marcas e produtos da farmacêutica; conclusão ainda depende do aval do Cade.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-5.jpg?v=f1780908" alt="Linha de produção industrial da farmacêutica" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T07:01-03:00">07:01</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Consumo global de carvão deve bater recorde em 2026 com crise no Oriente Médio, diz AIE</h3><p class="ult-dek">Encarecimento do gás natural liquefeito levou países importadores a acionar mais térmicas a carvão, invertendo a previsão inicial de queda.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-4.jpg?v=3ec7e0df" alt="Usina termelétrica a carvão" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T06:51-03:00">06:51</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Tecnologia</span></div><h3 class="ult-h">Elizabeth Holmes pede à Justiça dos EUA anulação da condenação por fraude na Theranos</h3><p class="ult-dek">Defesa da fundadora da startup afirma ter encontrado 17,9 TB de arquivos na nuvem que promotores federais teriam dado como perdidos.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-3.jpg?v=3493b0ab" alt="Elizabeth Holmes, fundadora da Theranos" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T06:40-03:00">06:40</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Congresso dos EUA aprova proibição da importação de carros chineses por pelo menos 15 anos</h3><p class="ult-dek">Texto passou na Câmara com amplo apoio bipartidário após aprovação no Senado e segue para sanção de Donald Trump.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-2.jpg?v=cdcabc70" alt="Veículos chineses no setor automotivo" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-18/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-18T06:35-03:00">06:35</time> · <span class="ult-src">Olhar Digital</span> · <span class="ult-tag">Ciência</span></div><h3 class="ult-h">Ferramenta online monitora aproximações de satélites Starlink, que manobram a cada 76 segundos</h3><p class="ult-dek">Relatório à FCC aponta 207.152 manobras evasivas em seis meses; indicador de risco orbital caiu de 164 dias em 2018 para 2,2 dias.</p></div><img class="ult-thumb" src="img/2026-12-18/ultimas-1.jpg?v=2ab9b556" alt="Constelação de satélites em órbita da Terra" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
