@@ -1,9 +1,9 @@
 [
   {
     "label": "Ibovespa",
-    "price": "165 mil",
+    "price": "165,0 mil",
     "chg": "+0,87%",
-    "text": "165 mil pts"
+    "text": "165,0 mil pts"
   },
   {
     "label": "DÓLAR",
@@ -19,9 +19,9 @@
   },
   {
     "label": "VALE3",
-    "price": "54,59",
-    "chg": "-1,11%",
-    "text": "R$54,59"
+    "price": "55,10",
+    "chg": "+0,93%",
+    "text": "R$55,10"
   },
   {
     "label": "ITUB4",
@@ -37,9 +37,9 @@
   },
   {
     "label": "BBAS3",
-    "price": "15,31",
-    "chg": "+2,55%",
-    "text": "R$15,31"
+    "price": "15,17",
+    "chg": "-0,91%",
+    "text": "R$15,17"
   },
   {
     "label": "ABEV3",
@@ -49,44 +49,44 @@
   },
   {
     "label": "B3SA3",
-    "price": "15,15",
-    "chg": "+3,34%",
-    "text": "R$15,15"
+    "price": "15,08",
+    "chg": "-0,46%",
+    "text": "R$15,08"
   },
   {
     "label": "WEGE3",
-    "price": "46,67",
-    "chg": "+0,28%",
-    "text": "R$46,67"
+    "price": "47,00",
+    "chg": "+0,71%",
+    "text": "R$47,00"
   },
   {
     "label": "RENT3",
-    "price": "28,12",
-    "chg": "-0,60%",
-    "text": "R$28,12"
+    "price": "28,57",
+    "chg": "+1,60%",
+    "text": "R$28,57"
   },
   {
     "label": "MGLU3",
-    "price": "8,55",
-    "chg": "-2,95%",
-    "text": "R$8,55"
+    "price": "8,80",
+    "chg": "+2,92%",
+    "text": "R$8,80"
   },
   {
     "label": "EQTL3",
-    "price": "35,11",
-    "chg": "+0,92%",
-    "text": "R$35,11"
+    "price": "35,22",
+    "chg": "+0,31%",
+    "text": "R$35,22"
   },
   {
     "label": "SUZB3",
-    "price": "47,92",
-    "chg": "-1,13%",
-    "text": "R$47,92"
+    "price": "46,67",
+    "chg": "-2,61%",
+    "text": "R$46,67"
   },
   {
     "label": "PRIO3",
-    "price": "54,50",
-    "chg": "+0,31%",
-    "text": "R$54,50"
+    "price": "56,15",
+    "chg": "+3,03%",
+    "text": "R$56,15"
   }
 ]
