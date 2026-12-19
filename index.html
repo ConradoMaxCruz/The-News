@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261219055445"/>
+<link rel="stylesheet" href="styles.css?v=20261219081312"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261219055445"/>
+<meta name="edition-version" content="20261219081312"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-19T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-19T08:13-03:00">08:13</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Sábado, 19 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-19T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-19T08:13-03:00">08:13</time></span>
     <span>Nº 090</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-19/ultimas-5.html"><time>07:05</time><span>Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto</span></a></li><li><a href="materias/2026-12-19/ultimas-4.html"><time>07:00</time><span>Democratas abrem ofensiva no Congresso dos EUA contra narrativa de Trump sobre o 6 de janeiro</span></a></li><li><a href="materias/2026-12-19/ultimas-3.html"><time>06:21</time><span>Morre aos 84 anos a atriz Geneviève Bujold, indicada ao Oscar por &#x27;Ana dos Mil Dias&#x27;</span></a></li><li><a href="materias/2026-12-19/ultimas-2.html"><time>06:10</time><span>Correção nos EUA e pacote fiscal puxam Ibovespa para queda de mais de 7% em dezembro</span></a></li><li><a href="materias/2026-12-19/ultimas-1.html"><time>06:00</time><span>Denúncia da PGR ao STF detalha apoio de empresários à fuga de Alexandre Ramagem por Roraima</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-19/ultimas-5.html"><time>07:05</time><span>Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-19/ultimas-4.html"><time>07:00</time><span>Democratas abrem ofensiva no Congresso dos EUA contra narrativa de Trump sobre o 6 de janeiro</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-19/ultimas-3.html"><time>06:21</time><span>Morre aos 84 anos a atriz Geneviève Bujold, indicada ao Oscar por &#x27;Ana dos Mil Dias&#x27;</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-19/ultimas-2.html"><time>06:10</time><span>Correção nos EUA e pacote fiscal puxam Ibovespa para queda de mais de 7% em dezembro</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-19/ultimas-1.html"><time>06:00</time><span>Denúncia da PGR ao STF detalha apoio de empresários à fuga de Alexandre Ramagem por Roraima</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:13</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:13</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-19/capa-1.html"><img class="dq-thumb" src="img/2026-12-19/capa.jpg?v=b43aa8c8" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">&#x27;É quase um assalto&#x27;, diz Lula sobre valor recorde de emendas no Orçamento de 2027</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-19/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-19/ultimas-2.jpg?v=f9ecfe4d" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Correção nos EUA e pacote fiscal puxam Ibovespa para queda de mais de 7% em dezembro</span><span class="pr-meta">CNN Brasil · 06:10</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-19/mundo-1.html"><img class="dq-thumb" src="img/2026-12-19/card-mundo-1.jpg?v=51a3a65d" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Em cenário inédito, ONU deve nomear comando interino após impasse sobre secretário-geral</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-19/brasil-1.html"><img class="dq-thumb" src="img/2026-12-19/card-brasil-1.jpg?v=d8d0481f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-19/ia-1.html"><img class="dq-thumb" src="img/2026-12-19/card-ia-1.jpg?v=027c413b" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Anthropic divulga centenas de hipóteses de biologia geradas por IA e oferece até US$ 100 milhões para testes</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-19/automoveis-1.html"><img class="dq-thumb" src="img/2026-12-19/card-auto-1.jpg?v=57b4646f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Automóveis</span><span class="pr-h">Congresso dos EUA aprova lei que barra carros chineses até 2042</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-19/saude-2.html"><img class="dq-thumb" src="img/2026-12-19/card-saude-2.jpg?v=32f882d4" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Mortes por sarampo nos EUA sobem para 22 em 2026 no pior surto em 35 anos</span><span class="pr-meta">g1</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:13</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-19/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-19T07:05-03:00">07:05</time> · <span class="ult-src">Olhar Digital</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto</h3><p class="ult-dek">Levantamento da Endeavor com 124 scale-ups brasileiras mostra que agentes de IA deixaram de ser recurso acessório e passaram a estruturar o produto principal.</p></div><img class="ult-thumb" src="img/2026-12-19/ultimas-5.jpg?v=98bd9051" alt="Ilustração sobre agentes de inteligência artificial em empresas" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-19/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-19T07:00-03:00">07:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Democratas abrem ofensiva no Congresso dos EUA contra narrativa de Trump sobre o 6 de janeiro</h3><p class="ult-dek">Oposição americana articula apuração sobre eventual uso de verbas de acordos judiciais para beneficiar aliados e réus ligados à invasão do Capitólio em 2021.</p></div><img class="ult-thumb" src="img/2026-12-19/ultimas-4.jpg?v=fb6b339b" alt="Capitólio dos Estados Unidos em Washington" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-19/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-19T06:21-03:00">06:21</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Morre aos 84 anos a atriz Geneviève Bujold, indicada ao Oscar por &#x27;Ana dos Mil Dias&#x27;</h3><p class="ult-dek">Atriz canadense faleceu em Los Angeles na sexta-feira (18), segundo comunicado da família; ela construiu mais de 50 anos de carreira no cinema.</p></div><img class="ult-thumb" src="img/2026-12-19/ultimas-3.jpg?v=1bba441b" alt="Atriz canadense Geneviève Bujold" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-19/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-19T06:10-03:00">06:10</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Correção nos EUA e pacote fiscal puxam Ibovespa para queda de mais de 7% em dezembro</h3><p class="ult-dek">Na contramão do histórico de rali de fim de ano — quase 70% dos dezembros desde 2000 fecharam no azul —, a bolsa brasileira recua pressionada pelo exterior e pelo quadro fiscal.</p></div><img class="ult-thumb" src="img/2026-12-19/ultimas-2.jpg?v=f9ecfe4d" alt="Painel de cotações da B3, a bolsa de valores brasileira" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-19/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-19T06:00-03:00">06:00</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Denúncia da PGR ao STF detalha apoio de empresários à fuga de Alexandre Ramagem por Roraima</h3><p class="ult-dek">Áudio interceptado pela PF integra peça apresentada ao Supremo contra o empresário Rodrigo Cataratas e seu filho, apontados como responsáveis pela logística até os EUA.</p></div><img class="ult-thumb" src="img/2026-12-19/ultimas-1.jpg?v=97343faa" alt="Ex-deputado Alexandre Ramagem" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
