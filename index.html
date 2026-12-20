@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261220055508"/>
+<link rel="stylesheet" href="styles.css?v=20261220080923"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261220055508"/>
+<meta name="edition-version" content="20261220080923"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-20T05:55-03:00">05:55</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-20T08:09-03:00">08:09</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Domingo, 20 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-20T05:55-03:00">05:55</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-20T08:09-03:00">08:09</time></span>
     <span>Nº 091</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-20/ultimas-4.html"><time>08:00</time><span>Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log</span></a></li><li><a href="materias/2026-12-20/ultimas-3.html"><time>07:39</time><span>Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos</span></a></li><li><a href="materias/2026-12-20/ultimas-2.html"><time>07:00</time><span>STF entra em recesso sem revezamento na Presidência e com todos os ministros trabalhando</span></a></li><li><a href="materias/2026-12-20/ultimas-1.html"><time>06:00</time><span>Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-20/ultimas-4.html"><time>08:00</time><span>Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-20/ultimas-3.html"><time>07:39</time><span>Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-20/ultimas-2.html"><time>07:00</time><span>STF entra em recesso sem revezamento na Presidência e com todos os ministros trabalhando</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-20/ultimas-1.html"><time>06:00</time><span>Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:09</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,31 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:55</span>
+        <span class="live-when">até as 08:09</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-20/capa-1.html"><img class="dq-thumb" src="img/2026-12-20/capa.jpg?v=f7d06f47" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">LCI, LCA e outros títulos perdem isenção de Imposto de Renda em 2027; veja o que muda</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-20/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-20/ultimas-3.jpg?v=7f16198a" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos</span><span class="pr-meta">g1 · 07:39</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-20/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-20/ultimas-2.jpg?v=93a5d856" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Política</span><span class="pr-h">STF entra em recesso sem revezamento na Presidência e com todos os ministros trabalhando</span><span class="pr-meta">CNN Brasil · 07:00</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-20/brasil-1.html"><img class="dq-thumb" src="img/2026-12-20/card-brasil-1.jpg?v=58df6e03" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Reforma tributária: governo e estados propõem adiar CBS e imposto do pecado para março</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-20/mundo-1.html"><img class="dq-thumb" src="img/2026-12-20/card-mundo-1.jpg?v=aa5da99e" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Cuba promete &#x27;inferno na Terra&#x27; em caso de invasão dos EUA após ameaças de Trump</span><span class="pr-meta">g1</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-20/ia-1.html"><img class="dq-thumb" src="img/2026-12-20/card-ia-1.jpg?v=5d636779" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Pesquisador do Google DeepMind pede demissão e alerta para risco de um &#x27;Chernobyl da IA&#x27;</span><span class="pr-meta">Olhar Digital</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-20/ciencia-1.html"><img class="dq-thumb" src="img/2026-12-20/card-ciencia-1.jpg?v=89ffdee7" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Ciência</span><span class="pr-h">Starship decola pela 16ª vez neste domingo em busca de captura inédita dos dois estágios</span><span class="pr-meta">Olhar Digital</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-20/saude-2.html"><img class="dq-thumb" src="img/2026-12-20/card-saude-2.jpg?v=bff91046" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Saúde</span><span class="pr-h">Vacina de mRNA mostra resultado promissor contra retorno do câncer de bexiga em estudo</span><span class="pr-meta">g1</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:09</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-20/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-20T08:00-03:00">08:00</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log</h3><p class="ult-dek">Com menos peso dos incentivos fiscais, empresas tendem a escolher centros de distribuição por critérios operacionais; vacância no país está perto de 5% e Nordeste surge como frente de expansão.</p></div><img class="ult-thumb" src="img/2026-12-20/ultimas-4.jpg?v=8a5ce530" alt="Sergio Fischer, CEO da Log CP" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-20/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-20T07:39-03:00">07:39</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos</h3><p class="ult-dek">Apoiadores de Benjamin Netanyahu entraram em choque com a polícia na rodovia Ayalon, em Tel Aviv; mais de 20 manifestantes foram presos na mobilização contra o premiê Gadi Eisenkot.</p></div><img class="ult-thumb" src="img/2026-12-20/ultimas-3.jpg?v=7f16198a" alt="Protesto contra o novo governo de Israel em Tel Aviv" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-20/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-20T07:00-03:00">07:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Política</span></div><h3 class="ult-h">STF entra em recesso sem revezamento na Presidência e com todos os ministros trabalhando</h3><p class="ult-dek">Edson Fachin permanecerá no plantão da Presidência até 31 de janeiro, sem alternância com Alexandre de Moraes, enquanto os dez ministros mantêm seus gabinetes ativos para gerir os próprios processos.</p></div><img class="ult-thumb" src="img/2026-12-20/ultimas-2.jpg?v=93a5d856" alt="Luiz Edson Fachin e Alexandre de Moraes no plenário do STF" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-20/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-20T06:00-03:00">06:00</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Investidor estratégico e corte de dívidas puxam fusões e aquisições no Brasil em 2026</h3><p class="ult-dek">Levantamento do Banco Genial aponta R$ 61 bilhões nas 11 maiores transações com ativos integralmente no país; compra da Serra Verde e venda de cimentos da CSN lideram o ranking.</p></div><img class="ult-thumb" src="img/2026-12-20/ultimas-1.jpg?v=5bd83d60" alt="Negócios e fusões e aquisições no Brasil" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
