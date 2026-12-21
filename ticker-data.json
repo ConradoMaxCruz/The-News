@@ -1,92 +1,92 @@
 [
   {
     "label": "Ibovespa",
-    "price": "166,6 mil",
-    "chg": "+0,96%",
-    "text": "166,6 mil pts"
+    "price": "167,5 mil",
+    "chg": "+1,50%",
+    "text": "167,5 mil pts"
   },
   {
     "label": "DÓLAR",
-    "price": "5,66",
+    "price": "5,65",
     "chg": "+0,07%",
-    "text": "R$5,66"
+    "text": "R$5,65"
   },
   {
     "label": "PETR4",
-    "price": "41,28",
-    "chg": "+1,45%",
-    "text": "R$41,28"
+    "price": "41,55",
+    "chg": "+2,11%",
+    "text": "R$41,55"
   },
   {
     "label": "VALE3",
-    "price": "55,51",
-    "chg": "+0,89%",
-    "text": "R$55,51"
+    "price": "55,58",
+    "chg": "+1,02%",
+    "text": "R$55,58"
   },
   {
     "label": "ITUB4",
-    "price": "39,06",
-    "chg": "+1,75%",
-    "text": "R$39,06"
+    "price": "39,15",
+    "chg": "+1,98%",
+    "text": "R$39,15"
   },
   {
     "label": "BBDC4",
-    "price": "14,18",
-    "chg": "-0,14%",
-    "text": "R$14,18"
+    "price": "14,25",
+    "chg": "+0,35%",
+    "text": "R$14,25"
   },
   {
     "label": "BBAS3",
-    "price": "15,01",
-    "chg": "-0,79%",
-    "text": "R$15,01"
+    "price": "14,96",
+    "chg": "-1,12%",
+    "text": "R$14,96"
   },
   {
     "label": "ABEV3",
-    "price": "14,99",
-    "chg": "+0,74%",
-    "text": "R$14,99"
+    "price": "15,05",
+    "chg": "+1,14%",
+    "text": "R$15,05"
   },
   {
     "label": "B3SA3",
-    "price": "15,38",
-    "chg": "+0,98%",
-    "text": "R$15,38"
+    "price": "15,46",
+    "chg": "+1,51%",
+    "text": "R$15,46"
   },
   {
     "label": "WEGE3",
-    "price": "47,35",
-    "chg": "+0,24%",
-    "text": "R$47,35"
+    "price": "47,79",
+    "chg": "+1,01%",
+    "text": "R$47,79"
   },
   {
     "label": "RENT3",
-    "price": "29,10",
-    "chg": "+2,03%",
-    "text": "R$29,10"
+    "price": "29,18",
+    "chg": "+2,31%",
+    "text": "R$29,18"
   },
   {
     "label": "MGLU3",
-    "price": "8,84",
-    "chg": "-1,23%",
-    "text": "R$8,84"
+    "price": "8,81",
+    "chg": "-1,56%",
+    "text": "R$8,81"
   },
   {
     "label": "EQTL3",
-    "price": "35,51",
-    "chg": "+1,75%",
-    "text": "R$35,51"
+    "price": "35,76",
+    "chg": "+2,46%",
+    "text": "R$35,76"
   },
   {
     "label": "SUZB3",
-    "price": "47,72",
-    "chg": "+0,46%",
-    "text": "R$47,72"
+    "price": "47,88",
+    "chg": "+0,80%",
+    "text": "R$47,88"
   },
   {
     "label": "PRIO3",
-    "price": "55,91",
-    "chg": "+1,01%",
-    "text": "R$55,91"
+    "price": "55,94",
+    "chg": "+1,07%",
+    "text": "R$55,94"
   }
 ]
