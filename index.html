@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261222055705"/>
+<link rel="stylesheet" href="styles.css?v=20261222081313"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261222055705"/>
+<meta name="edition-version" content="20261222081313"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-22T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-22T08:13-03:00">08:13</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Terça-feira, 22 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-22T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-22T08:13-03:00">08:13</time></span>
     <span>Nº 093</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-22/ultimas-6.html"><time>08:06</time><span>Câmara dos EUA aprova controle mais rígido a chips de IA e China ameaça retaliar</span></a></li><li><a href="materias/2026-12-22/ultimas-5.html"><time>08:01</time><span>Irã confirma ataque com drones a base militar usada pelos EUA no Kuwait</span></a></li><li><a href="materias/2026-12-22/ultimas-4.html"><time>07:45</time><span>PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro</span></a></li><li><a href="materias/2026-12-22/ultimas-3.html"><time>07:44</time><span>Onda de calor atinge 15 estados e o DF com marcas até 7°C acima da média até o Ano Novo</span></a></li><li><a href="materias/2026-12-22/ultimas-2.html"><time>07:19</time><span>Mendonça pede vista e suspende julgamento no STF sobre decisões individuais</span></a></li><li><a href="materias/2026-12-22/ultimas-1.html"><time>06:54</time><span>Receita abre às 10h consulta ao lote da malha fina do Imposto de Renda</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-6.html"><time>08:06</time><span>Câmara dos EUA aprova controle mais rígido a chips de IA e China ameaça retaliar</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-5.html"><time>08:01</time><span>Irã confirma ataque com drones a base militar usada pelos EUA no Kuwait</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-4.html"><time>07:45</time><span>PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-3.html"><time>07:44</time><span>Onda de calor atinge 15 estados e o DF com marcas até 7°C acima da média até o Ano Novo</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-2.html"><time>07:19</time><span>Mendonça pede vista e suspende julgamento no STF sobre decisões individuais</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-22/ultimas-1.html"><time>06:54</time><span>Receita abre às 10h consulta ao lote da malha fina do Imposto de Renda</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:13</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,33 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:13</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-22/capa-1.html"><img class="dq-thumb" src="img/2026-12-22/capa.jpg?v=6b32c9c5" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Política</span><span class="pr-h">Mendonça autoriza abertura de inquérito para investigar Hugo Motta no caso Master</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-22/ultimas-4.html"><img class="dq-thumb" src="img/2026-12-22/ultimas-4.jpg?v=0d6c40e0" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro</span><span class="pr-meta">g1 · 07:45</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-22/ultimas-6.html"><img class="dq-thumb" src="img/2026-12-22/ultimas-6.jpg?v=b4f7e8fa" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Câmara dos EUA aprova controle mais rígido a chips de IA e China ameaça retaliar</span><span class="pr-meta">InfoMoney · 08:06</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-22/ultimas-5.html"><img class="dq-thumb" src="img/2026-12-22/ultimas-5.jpg?v=4a61c342" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Irã confirma ataque com drones a base militar usada pelos EUA no Kuwait</span><span class="pr-meta">InfoMoney · 08:01</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-22/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-22/ultimas-2.jpg?v=75bdb6b4" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Mendonça pede vista e suspende julgamento no STF sobre decisões individuais</span><span class="pr-meta">g1 · 07:19</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-22/ia-1.html"><img class="dq-thumb" src="img/2026-12-22/card-ia-1.jpg?v=91c331fe" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com regras de segurança mais rígidas</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-22/mundo-1.html"><img class="dq-thumb" src="img/2026-12-22/card-mundo-1.jpg?v=0558924e" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">China adverte EUA para que parem de prejudicar seus laços com a América Latina</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-22/brasil-1.html"><img class="dq-thumb" src="img/2026-12-22/card-brasil-1.jpg?v=2c1f6a61" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Fux vota contra proposta de Gilmar Mendes para restringir decisões individuais no STF</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-22/ciencia-1.html"><img class="dq-thumb" src="img/2026-12-22/card-ciencia-1.jpg?v=16deda84" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Ciência</span><span class="pr-h">SpaceX lança Starship e captura propulsor em teste; nave retorna nesta terça</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-22/tecnologia-1.html"><img class="dq-thumb" src="img/2026-12-22/card-tech-1.jpg?v=1b9c87e2" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Tecnologia</span><span class="pr-h">Por que o Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia</span><span class="pr-meta">BBC News Brasil</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:13</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-6.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T08:06-03:00">08:06</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">IA</span></div><h3 class="ult-h">Câmara dos EUA aprova controle mais rígido a chips de IA e China ameaça retaliar</h3><p class="ult-dek">Deputados americanos aprovaram por 331 a 0 projeto que exige verificação de localização em chips exportados e vai à sanção de Trump; Pequim prometeu contramedidas.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-6.jpg?v=b4f7e8fa" alt="Detalhe de microchip eletrônico sobre placa de circuito" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T08:01-03:00">08:01</time> · <span class="ult-src">InfoMoney</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Irã confirma ataque com drones a base militar usada pelos EUA no Kuwait</h3><p class="ult-dek">Guarda Revolucionária disse ter mirado centro de comando na Base Aérea de Ali Al Salem; governo do Kuwait condenou a ação como violação de sua soberania.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-5.jpg?v=4a61c342" alt="Bandeiras do Irã e dos Estados Unidos em encontro diplomático" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T07:45-03:00">07:45</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">PF mira escritório de Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro</h3><p class="ult-dek">Agentes cumprem 21 mandados autorizados pelo STF em cinco cidades para apurar movimentações suspeitas ligadas a empresas, contas de terceiros e plataformas de apostas.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-4.jpg?v=0d6c40e0" alt="Senador Flávio Bolsonaro em evento público" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T07:44-03:00">07:44</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Onda de calor atinge 15 estados e o DF com marcas até 7°C acima da média até o Ano Novo</h3><p class="ult-dek">Primeiro fenômeno do tipo neste verão ganha força a partir de quarta-feira (23) e deve durar até 1º de janeiro, alcançando todas as regiões do país, incluindo o Paraná.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-3.jpg?v=e5757e85" alt="Pessoas caminhando sob sol forte em dia de calor intenso" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T07:19-03:00">07:19</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Mendonça pede vista e suspende julgamento no STF sobre decisões individuais</h3><p class="ult-dek">Placar estava empatado em 1 a 1 após voto favorável de Gilmar Mendes e divergência de Luiz Fux; análise discute regras para evitar suspensão de liminares entre colegas.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-2.jpg?v=75bdb6b4" alt="Ministro André Mendonça durante sessão plenária no STF" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-22/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-22T06:54-03:00">06:54</time> · <span class="ult-src">Agência Brasil</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Receita abre às 10h consulta ao lote da malha fina do Imposto de Renda</h3><p class="ult-dek">Lote residual de dezembro paga R$ 498,5 milhões a 141.594 contribuintes que regularizaram pendências; depósito será feito em 30 de dezembro.</p></div><img class="ult-thumb" src="img/2026-12-22/ultimas-1.jpg?v=57d54cf3" alt="Pessoa consultando dados do Imposto de Renda em computador" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
