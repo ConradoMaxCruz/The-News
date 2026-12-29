@@ -1,14 +1,14 @@
 [
   {
     "label": "Ibovespa",
-    "price": "167,5 mil",
-    "chg": "+0,31%",
-    "text": "167.520 pts"
+    "price": "168,6 mil",
+    "chg": "+0,98%",
+    "text": "168.633 pts"
   },
   {
     "label": "DÓLAR",
     "price": "5,67",
-    "chg": "-0,18%",
+    "chg": "-0,15%",
     "text": "R$5,67"
   },
   {
@@ -67,9 +67,9 @@
   },
   {
     "label": "MGLU3",
-    "price": "10,07",
-    "chg": "+12,39%",
-    "text": "R$10,07"
+    "price": "8,87",
+    "chg": "-11,92%",
+    "text": "R$8,87"
   },
   {
     "label": "EQTL3",
