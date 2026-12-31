@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20261231055607"/>
+<link rel="stylesheet" href="styles.css?v=20261231081427"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20261231055607"/>
+<meta name="edition-version" content="20261231081427"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-31T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2026-12-31T08:14-03:00">08:14</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Quinta-feira, 31 de dezembro de 2026</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2026-12-31T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2026-12-31T08:14-03:00">08:14</time></span>
     <span>Nº 102</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2026-12-31/ultimas-5.html"><time>07:48</time><span>Vento derruba palco e Porto Alegre adia festa de Réveillon para domingo</span></a></li><li><a href="materias/2026-12-31/ultimas-4.html"><time>06:57</time><span>Quenianos Samwel Mailu e Sheila Chepkirui vencem a São Silvestre antecipada pelo calor</span></a></li><li><a href="materias/2026-12-31/ultimas-3.html"><time>06:08</time><span>Irã diz estar pronto para a guerra e alerta que novo ataque dos EUA ameaçaria a região</span></a></li><li><a href="materias/2026-12-31/ultimas-2.html"><time>06:00</time><span>Minério de ferro brasileiro perde 37% do valor em 2026 com frete mais caro e China mais fraca</span></a></li><li><a href="materias/2026-12-31/ultimas-1.html"><time>06:00</time><span>Guterres deixa o comando da ONU após dez anos; Catherine Pollard assume de forma interina</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-31/ultimas-5.html"><time>07:48</time><span>Vento derruba palco e Porto Alegre adia festa de Réveillon para domingo</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-31/ultimas-4.html"><time>06:57</time><span>Quenianos Samwel Mailu e Sheila Chepkirui vencem a São Silvestre antecipada pelo calor</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-31/ultimas-3.html"><time>06:08</time><span>Irã diz estar pronto para a guerra e alerta que novo ataque dos EUA ameaçaria a região</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-31/ultimas-2.html"><time>06:00</time><span>Minério de ferro brasileiro perde 37% do valor em 2026 com frete mais caro e China mais fraca</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2026-12-31/ultimas-1.html"><time>06:00</time><span>Guterres deixa o comando da ONU após dez anos; Catherine Pollard assume de forma interina</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:14</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:14</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2026-12-31/capa-1.html"><img class="dq-thumb" src="img/2026-12-31/capa.jpg?v=4009b04a" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Política</span><span class="pr-h">Marina Silva contesta Lula após ficar fora do novo ministério</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-31/ultimas-3.html"><img class="dq-thumb" src="img/2026-12-31/ultimas-3.jpg?v=7cfcbedc" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Irã diz estar pronto para a guerra e alerta que novo ataque dos EUA ameaçaria a região</span><span class="pr-meta">g1 · 06:08</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-31/brasil-1.html"><img class="dq-thumb" src="img/2026-12-31/brasil1.jpg?v=2cef773b" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Rio Grande do Sul</span><span class="pr-h">Temporais atingem 63 cidades do Rio Grande do Sul e deixam dois mortos</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-31/mundo-1.html"><img class="dq-thumb" src="img/2026-12-31/mundo1.jpg?v=b33b643c" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Ásia</span><span class="pr-h">Avalanche na Caxemira indiana pode ter soterrado cerca de 60 pessoas</span><span class="pr-meta">Folha de S.Paulo</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-31/automoveis-1.html"><img class="dq-thumb" src="img/2026-12-31/auto1.jpg?v=a686b82a" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Indústria</span><span class="pr-h">Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2026-12-31/tecnologia-1.html"><img class="dq-thumb" src="img/2026-12-31/tec1.jpg?v=2e9c3a4b" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Internet</span><span class="pr-h">Lula sanciona Lei do Streaming com cota para produções brasileiras</span><span class="pr-meta">Tecnoblog</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-31/ultimas-1.html"><img class="dq-thumb" src="img/2026-12-31/ultimas-1.jpg?v=3fc7cb8a" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Guterres deixa o comando da ONU após dez anos; Catherine Pollard assume de forma interina</span><span class="pr-meta">CNN Brasil · 06:00</span></span></a></li>
+        <li class="dq-item"><a href="materias/2026-12-31/ultimas-2.html"><img class="dq-thumb" src="img/2026-12-31/ultimas-2.jpg?v=b4d0309d" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Minério de ferro brasileiro perde 37% do valor em 2026 com frete mais caro e China mais fraca</span><span class="pr-meta">CNN Brasil · 06:00</span></span></a></li>
         <li class="dq-item"><a href="materias/2026-12-31/ia-1.html"><img class="dq-thumb" src="img/2026-12-31/ia1.jpg?v=30df5348" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Empresa de Musk teria usado IA da Anthropic para treinar o Grok sem autorização</span><span class="pr-meta">Tecnoblog</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:14</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2026-12-31/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-31T07:48-03:00">07:48</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Clima</span></div><h3 class="ult-h">Vento derruba palco e Porto Alegre adia festa de Réveillon para domingo</h3><p class="ult-dek">Com alerta vermelho para tempestade, prefeitura diz que não há tempo para remontar a estrutura no Parque Harmonia com segurança.</p></div><img class="ult-thumb" src="img/2026-12-31/ultimas-5.jpg?v=94891aff" alt="Estrutura do palco de Réveillon no Parque Harmonia, em Porto Alegre" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-31/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-31T06:57-03:00">06:57</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Quenianos Samwel Mailu e Sheila Chepkirui vencem a São Silvestre antecipada pelo calor</h3><p class="ult-dek">Na 101ª edição da prova, a brasileira Núbia Oliveira ficou em 3º lugar entre as mulheres.</p></div><img class="ult-thumb" src="img/2026-12-31/ultimas-4.jpg?v=b44c608c" alt="Samwel Mailu cruza a linha de chegada da São Silvestre 2026" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-31/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-31T06:08-03:00">06:08</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Irã diz estar pronto para a guerra e alerta que novo ataque dos EUA ameaçaria a região</h3><p class="ult-dek">Chanceler Abbas Araqchi reagiu a relatos de que Trump avalia nova rodada de bombardeios contra o país.</p></div><img class="ult-thumb" src="img/2026-12-31/ultimas-3.jpg?v=7cfcbedc" alt="Donald Trump discursa em evento em Mar-a-Lago, na Flórida" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-31/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-31T06:00-03:00">06:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Minério de ferro brasileiro perde 37% do valor em 2026 com frete mais caro e China mais fraca</h3><p class="ult-dek">A tonelada com 65% de ferro caiu de US$ 96,88 para US$ 61,47 no porto de origem, segundo a consultoria SMM.</p></div><img class="ult-thumb" src="img/2026-12-31/ultimas-2.jpg?v=b4d0309d" alt="Pilhas de minério de ferro em terminal portuário" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2026-12-31/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><time datetime="2026-12-31T06:00-03:00">06:00</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Guterres deixa o comando da ONU após dez anos; Catherine Pollard assume de forma interina</h3><p class="ult-dek">Sem acordo no Conselho de Segurança sobre o sucessor, uma alta funcionária da organização chefiará a ONU por dois meses.</p></div><img class="ult-thumb" src="img/2026-12-31/ultimas-1.jpg?v=3fc7cb8a" alt="António Guterres, secretário-geral da ONU" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
