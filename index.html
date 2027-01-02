@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="styles.css?v=20270102055613"/>
+<link rel="stylesheet" href="styles.css?v=20270102081154"/>
 <link rel="icon" href="favicon.svg?v=a7300f0278" type="image/svg+xml"/>
 <link rel="icon" href="favicon.ico?v=a7300f0278" sizes="48x48"/>
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=a7300f0278"/>
 <link rel="manifest" href="site.webmanifest?v=a7300f0278"/>
 <meta name="theme-color" content="#472421"/>
-<meta name="edition-version" content="20270102055613"/>
+<meta name="edition-version" content="20270102081154"/>
 </head>
 <body>
 <div class="page">
@@ -31,11 +31,12 @@
   <div class="kicker">Edição matinal personalizada</div>
   <h1 class="brand">The Morning Newspaper</h1>
   <div class="sub">do Conrado</div>
-  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2027-01-02T05:56-03:00">05:56</time></p>
+  <p class="live-status" id="live-status"><span class="live-dot" aria-hidden="true"></span>Atualizado às <time datetime="2027-01-02T08:11-03:00">08:11</time></p>
   <nav class="topics" aria-label="Filtrar por editoria">
     <a class="pill is-active" href="#conteudo" data-filter="tudo" role="button" aria-pressed="true">Tudo</a>
     <a class="pill" href="#principais" data-filter="principais" role="button" aria-pressed="false">Principais</a>
     <a class="pill" href="#mercado" data-filter="mercado" role="button" aria-pressed="false">Mercado</a>
+    <a class="pill" href="#ultimas" data-filter="ultimas" role="button" aria-pressed="false">Últimas</a>
     <a class="pill" href="#ia" data-filter="ia" role="button" aria-pressed="false">IA</a>
     <a class="pill" href="#mundo" data-filter="mundo" role="button" aria-pressed="false">Mundo</a>
     <a class="pill" href="#brasil" data-filter="brasil" role="button" aria-pressed="false">Brasil</a>
@@ -47,12 +48,17 @@
   <div class="dateline">
     <span>São Paulo</span>
     <span>Sábado, 2 de janeiro de 2027</span>
-    <span class="dateline-updated">Atualizado às <time datetime="2027-01-02T05:56-03:00">05:56</time></span>
+    <span class="dateline-updated">Atualizado às <time datetime="2027-01-02T08:11-03:00">08:11</time></span>
     <span>Nº 104</span>
   </div>
   </header>
 
   <!-- portal:start -->
+    <div class="aovivo" id="aovivo" aria-label="Ao vivo: últimas manchetes">
+      <div class="av-label"><span class="live-dot" aria-hidden="true"></span>Ao vivo</div>
+      <div class="av-viewport"><ul class="av-track"><li><a href="materias/2027-01-02/ultimas-5.html"><time>07:24</time><span>Ataques no Irã deixam ao menos 13 mortos; Teerã dispara mísseis e Golfo entra em alerta</span></a></li><li><a href="materias/2027-01-02/ultimas-4.html"><time>05:49</time><span>Embaixadas dos EUA em Bagdá e Riade são alvo de drones após ofensiva contra o Irã</span></a></li><li><a href="materias/2027-01-02/ultimas-3.html"><time>00:00</time><span>Fim de semana tem temporais no PR, SC e SP; onda de calor segue do interior paulista ao Piauí</span></a></li><li><a href="materias/2027-01-02/ultimas-2.html"><span>Avalanches na Caxemira indiana deixam 72 mortos, na pior tempestade de inverno em décadas</span></a></li><li><a href="materias/2027-01-02/ultimas-1.html"><span>Petróleo só reage aos novos ataques ao Irã no domingo; Brent fechou 2026 com alta de 48%</span></a></li><li aria-hidden="true" class="av-dup"></li><li aria-hidden="true"><a tabindex="-1" href="materias/2027-01-02/ultimas-5.html"><time>07:24</time><span>Ataques no Irã deixam ao menos 13 mortos; Teerã dispara mísseis e Golfo entra em alerta</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2027-01-02/ultimas-4.html"><time>05:49</time><span>Embaixadas dos EUA em Bagdá e Riade são alvo de drones após ofensiva contra o Irã</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2027-01-02/ultimas-3.html"><time>00:00</time><span>Fim de semana tem temporais no PR, SC e SP; onda de calor segue do interior paulista ao Piauí</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2027-01-02/ultimas-2.html"><span>Avalanches na Caxemira indiana deixam 72 mortos, na pior tempestade de inverno em décadas</span></a></li><li aria-hidden="true"><a tabindex="-1" href="materias/2027-01-02/ultimas-1.html"><span>Petróleo só reage aos novos ataques ao Irã no domingo; Brent fechou 2026 com alta de 48%</span></a></li></ul></div>
+      <div class="av-ctrl"><span class="av-when">atualizado às 08:11</span><button type="button" class="av-btn" data-av="prev" aria-label="Manchete anterior">‹</button><button type="button" class="av-btn" data-av="next" aria-label="Próxima manchete">›</button></div>
+    </div>
     <div class="portal-bar">
       <form class="search" role="search" onsubmit="return false">
         <label class="sr-only" for="busca">Buscar notícias</label>
@@ -87,19 +93,32 @@
   </article>
 
   <!-- agora:start -->
-  <div class="agora" id="agora">
+  <div class="agora has-ultimas" id="agora">
     <section class="principais" id="principais" data-topic="principais" aria-labelledby="principais-title">
       <div class="live-head">
         <h2 class="live-title" id="principais-title">Destaques do dia</h2>
-        <span class="live-when">até as 05:56</span>
+        <span class="live-when">até as 08:11</span>
       </div>
       <ol class="pr-list dq-grid">
         <li class="dq-item"><a href="materias/2027-01-02/capa-1.html"><img class="dq-thumb" src="img/2027-01-02/capa.jpg?v=c9ef6bba" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Guerra</span><span class="pr-h">EUA e Israel retomam ataques de larga escala contra o Irã</span><span class="pr-meta">g1</span></span></a></li>
+        <li class="dq-item"><a href="materias/2027-01-02/ultimas-4.html"><img class="dq-thumb" src="img/2027-01-02/ultimas-4.jpg?v=12390495" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Embaixadas dos EUA em Bagdá e Riade são alvo de drones após ofensiva contra o Irã</span><span class="pr-meta">CNN Brasil · 05:49</span></span></a></li>
+        <li class="dq-item"><a href="materias/2027-01-02/ultimas-5.html"><img class="dq-thumb" src="img/2027-01-02/ultimas-5.jpg?v=d73772ea" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mundo</span><span class="pr-h">Ataques no Irã deixam ao menos 13 mortos; Teerã dispara mísseis e Golfo entra em alerta</span><span class="pr-meta">O Globo · 07:24</span></span></a></li>
         <li class="dq-item"><a href="materias/2027-01-02/brasil-1.html"><img class="dq-thumb" src="img/2027-01-02/brasil1.jpg?v=1deb76f1" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Política</span><span class="pr-h">Lula veta regra que livrava Congresso e Judiciário de cortes para cumprir meta fiscal</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2027-01-02/brasil-2.html"><img class="dq-thumb" src="img/2027-01-02/brasil2.jpg?v=9b9ec93f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Orçamento</span><span class="pr-h">Pagamento de emendas parlamentares chega a R$ 46,1 bilhões em 2026, recorde nominal</span><span class="pr-meta">g1</span></span></a></li>
-        <li class="dq-item"><a href="materias/2027-01-02/ia-1.html"><img class="dq-thumb" src="img/2027-01-02/ia1.jpg?v=f0772894" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">IA</span><span class="pr-h">Anthropic reconhece envio indevido de dados de usuários do Claude a terceirizada</span><span class="pr-meta">Olhar Digital</span></span></a></li>
-        <li class="dq-item"><a href="materias/2027-01-02/automoveis-3.html"><img class="dq-thumb" src="img/2027-01-02/automoveis3.jpg?v=389cf6e6" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Mercado</span><span class="pr-h">BYD termina 2026 como quarta marca de carros mais vendida do Brasil</span><span class="pr-meta">Olhar Digital</span></span></a></li>
-        <li class="dq-item"><a href="materias/2027-01-02/ciencia-1.html"><img class="dq-thumb" src="img/2027-01-02/ciencia1.jpg?v=5339ed62" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Paleontologia</span><span class="pr-h">Fósseis de fungos encontrados em poços na Foz do Amazonas revelam pistas do clima antigo</span><span class="pr-meta">CNN Brasil</span></span></a></li>
+        <li class="dq-item"><a href="materias/2027-01-02/ultimas-1.html"><img class="dq-thumb" src="img/2027-01-02/ultimas-1.jpg?v=a7b3b0a8" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Economia</span><span class="pr-h">Petróleo só reage aos novos ataques ao Irã no domingo; Brent fechou 2026 com alta de 48%</span><span class="pr-meta">InfoMoney</span></span></a></li>
+        <li class="dq-item"><a href="materias/2027-01-02/ultimas-3.html"><img class="dq-thumb" src="img/2027-01-02/ultimas-3.jpg?v=10558b3f" alt="" loading="lazy"/><span class="dq-body"><span class="dq-tag">Brasil</span><span class="pr-h">Fim de semana tem temporais no PR, SC e SP; onda de calor segue do interior paulista ao Piauí</span><span class="pr-meta">g1 · 00:00</span></span></a></li>
+      </ol>
+    </section>
+    <section class="ultimas" id="ultimas" data-topic="ultimas" aria-labelledby="ultimas-title">
+      <div class="live-head">
+        <h2 class="live-title" id="ultimas-title"><span class="live-dot" aria-hidden="true"></span>Últimas</h2>
+        <span class="live-when">Atualizado às 08:11</span>
+      </div>
+      <ol class="ult-list">
+        <li class="ult-item has-thumb"><a href="materias/2027-01-02/ultimas-5.html"><div class="ult-text"><div class="ult-meta"><time datetime="2027-01-02T07:24-03:00">07:24</time> · <span class="ult-src">O Globo</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Ataques no Irã deixam ao menos 13 mortos; Teerã dispara mísseis e Golfo entra em alerta</h3><p class="ult-dek">Segundo a imprensa estatal iraniana, entre os mortos está o ex-negociador nuclear Saeed Jalili; houve alertas antiaéreos em vários países do Golfo e na Jordânia.</p></div><img class="ult-thumb" src="img/2027-01-02/ultimas-5.jpg?v=d73772ea" alt="Explosão ilumina o céu noturno de Teerã" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2027-01-02/ultimas-4.html"><div class="ult-text"><div class="ult-meta"><time datetime="2027-01-02T05:49-03:00">05:49</time> · <span class="ult-src">CNN Brasil</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Embaixadas dos EUA em Bagdá e Riade são alvo de drones após ofensiva contra o Irã</h3><p class="ult-dek">O Iraque relatou cinco ataques com drones contra a embaixada americana em Bagdá; em Riade, agências e diplomatas dizem que a representação foi atingida e houve fumaça.</p></div><img class="ult-thumb" src="img/2027-01-02/ultimas-4.jpg?v=12390495" alt="Fachada da embaixada dos Estados Unidos em Bagdá" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2027-01-02/ultimas-3.html"><div class="ult-text"><div class="ult-meta"><time datetime="2027-01-02T00:00-03:00">00:00</time> · <span class="ult-src">g1</span> · <span class="ult-tag">Brasil</span></div><h3 class="ult-h">Fim de semana tem temporais no PR, SC e SP; onda de calor segue do interior paulista ao Piauí</h3><p class="ult-dek">Uma frente fria favorece chuva forte com rajadas de até 70 km/h em São Paulo e no Paraná neste sábado; o calor acima da média deve durar até pelo menos 7 de janeiro em parte do país.</p></div><img class="ult-thumb" src="img/2027-01-02/ultimas-3.jpg?v=10558b3f" alt="Nuvens carregadas e raios sobre São Paulo durante chuva forte" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2027-01-02/ultimas-2.html"><div class="ult-text"><div class="ult-meta"><span class="ult-src">Folha</span> · <span class="ult-tag">Mundo</span></div><h3 class="ult-h">Avalanches na Caxemira indiana deixam 72 mortos, na pior tempestade de inverno em décadas</h3><p class="ult-dek">Neve de mais de 4 metros e frio intenso dificultam o resgate no vale de Gurez; dez pessoas seguem desaparecidas.</p></div><img class="ult-thumb" src="img/2027-01-02/ultimas-2.jpg?v=04d1bb0b" alt="Equipes de resgate caminham sobre a neve em vilarejo da Caxemira" loading="lazy"/></a></li>
+        <li class="ult-item has-thumb"><a href="materias/2027-01-02/ultimas-1.html"><div class="ult-text"><div class="ult-meta"><span class="ult-src">InfoMoney</span> · <span class="ult-tag">Economia</span></div><h3 class="ult-h">Petróleo só reage aos novos ataques ao Irã no domingo; Brent fechou 2026 com alta de 48%</h3><p class="ult-dek">Os contratos voltam a ser negociados no domingo à noite. Antes dos ataques, o Brent já tinha subido 7,1% na última sessão do ano, a US$ 90,33.</p></div><img class="ult-thumb" src="img/2027-01-02/ultimas-1.jpg?v=a7b3b0a8" alt="Navio petroleiro no Estreito de Ormuz" loading="lazy"/></a></li>
       </ol>
     </section>
   </div>
